@@ -50,6 +50,8 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 5. Rủi ro sắp tới (bảng: việc, cần trước, vì sao).
 
 ## Bản mới nhất (10/12/2026, chiều)
+> Tài liệu phát hành đã dựng lại: `docs/phat-hanh-2026-12.md` (10/12).
+
 **82%** (thiết kế 100%, code 78%) · thời gian đã qua 76% · **sớm khoảng 4 ngày**. Tăng 1 điểm so với sáng 10/12.
 
 Đã xong (9/12 → 10/12):
@@ -61,7 +63,7 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 Việc hoãn sau chuyến Đà Lạt: B2, B3, Chia theo món. U3 để nhánh `u3-toast`, không gộp. (Gia cố 46 hàm đã chuyển sang xong.)
 
 Tiếp theo:
-- Claude: tổng kết chuyến + xóa chuyến dọn hình (tuần 14–20/12); dựng lại tài liệu phát hành đã mất; nút tải hình QR báo rõ hơn (nếu anh muốn); sau chuyến: B2, B3, Chia theo món.
+- Claude: tổng kết chuyến + xóa chuyến dọn hình (tuần 14–20/12); nút tải hình QR báo rõ hơn (nếu anh muốn); sau chuyến: B2, B3, Chia theo món.
 - Anh: Google Publish + email liên hệ; chép bản sao lưu Production sang ổ thứ hai; `link` lại Staging trên máy (đang trỏ Production); đặt lại mật khẩu database Production hoặc xóa lịch sử PowerShell (mật khẩu nằm trong lệnh đã gõ); dùng thử Production sau khi áp.
 
 Trễ:

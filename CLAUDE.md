@@ -11,6 +11,7 @@ Chủ dự án: Nguyên Khang (UI/UX designer). Giao tiếp bằng tiếng Việ
 | Quyết định đang áp dụng | Mục "Quyết định đang áp dụng" + các mục "Chốt …" trong file này (mới nhất ở dưới cùng) |
 | Lịch sử chốt 14–18/10 (nguyên văn) | `docs/lich-su-chot-2026-10.md` |
 | Đề xuất Xấp ảnh cho chuyến | `docs/de-xuat-xap-anh.md` |
+| Phát hành lên Production (quy trình, thứ tự cổng, tương thích app × máy chủ, 9 lỗi A–E, việc hoãn) | `docs/phat-hanh-2026-12.md` (dựng lại 10/12) |
 | Lỗi đã gặp | Mục "Lỗi đã gặp, đừng lặp lại" cuối file |
 | Định hướng sản phẩm | https://claude.ai/code/artifact/be6b0138-86ef-4cd1-bbf6-4a8a10dca24a |
 | Kế hoạch đến tháng 1/2027 | https://claude.ai/code/artifact/1b8c88d0-e732-4508-a9e9-9040b27314f2 |
