@@ -624,3 +624,8 @@ Giao diện:
 - Đo tương phản bằng số trước khi nói một cặp màu đọc rõ (27/10 em nói chữ trắng đọc rõ trên màu avatar, thực tế chỉ `avatar-blue` đạt).
 - App một trang không tự tải bản mới khi chỉ đổi màn: 29/10 anh không thấy nút Khóa vì điện thoại còn chạy bản trước. Đã thêm tự nhận bản mới (`done-nha/app/src/lib/update.js`). Mỗi lần nhờ anh thử bản mới, nhắc tải lại trang trước.
 - Ghi tệp về máy anh (bàn giao, `_progress.md`): mỗi lần ghi dùng một thư mục tạm MỚI trong outputs và kiểm kích thước tệp trên máy sau khi ghi. 28/10 dùng lại đường dẫn cũ nên máy nhận bản cũ; tệp đọc từ máy cũng có lúc là bản cũ, đọc lại nếu thấy lạ.
+
+## Chốt 10/12/2026
+- **Đăng xuất** (anh đề xuất, làm trên nhánh `dang-xuat`, gộp `main` = `0c5dbab`): chỉ tài khoản Google thấy; hộp hỏi giữa màn, hiện Gmail; chặn khi còn khoản chưa gửi; xóa bản lưu, GIỮ STK và cài đặt theo chủ; Google luôn hiện bảng chọn tài khoản (`prompt=select_account`). Trang Xóa tài khoản: luôn có chặng "Không thể hoàn tác", Xuất CSV nhỏ, chấm bước bấm qua lại.
+- **Gia cố 46 hàm đã áp cả Staging (14:24) lẫn Production (15:02)**, sớm hơn hẹn "sau chuyến" vì anh duyệt làm luôn sau khi kiểm kê cho thấy chỉ là chuẩn hóa. Có sao lưu `pg_dump -n public` trước (`D:\done-nha-backup\prod-2026-12-10.sql`, một bản ở ổ D), đọc lại Production: 64/64 hàm DEFINER `pg_catalog, pg_temp`, `rls_auto_enable` hết quyền gọi từ API, sổ migration 6 dòng. `main` = `0d011f4`. Từ nay anh sửa thẳng trên Production theo từng việc; migration vẫn phải sao lưu + dry-run + anh duyệt.
+- Bài học: lệnh `pg_dump` trên Windows cần đường dẫn đầy đủ (`C:\Program Files\PostgreSQL\17\bin\pg_dump.exe`), chuỗi kết nối để trong biến bằng nháy đơn; mật khẩu gõ vào lệnh nằm trong lịch sử PowerShell.

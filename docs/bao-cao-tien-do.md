@@ -14,7 +14,7 @@ Phiên không có repo (vd chat claude.ai): gửi "Bản mới nhất" trong fil
 ## Cách tính %
 Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần; pha 1 thiết kế (13–25/10) 2 phần, pha 2 (26/10–28/12) 9 phần, tổng 11. **Từ 17/11 thêm 0,5 phần cho gói sửa Auth P0 (việc chen ngang 16–17/11), pha 2 thành 9,5, tổng 11,5**; vì vậy % từ 17/11 thấp hơn cách tính cũ khoảng 1 điểm. Việc "code xong, chờ anh thử máy thật" vẫn tính xong, kèm ghi chú.
 
-| Tuần | Gói việc | Trọng số | Xong 10/12 |
+| Tuần | Gói việc | Trọng số | Xong 10/12 (chiều) |
 |---|---|---|---|
 | Pha 1 | Thiết kế: canvas, Design System, bàn giao | 2 | 2 |
 | 26/10–1/11 | Khung app, đăng nhập khách + Google, Giữ chỗ, thẻ mời + Zalo | 1 | 1 |
@@ -27,10 +27,10 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 | 23–29/11 | Báo nợ, trang xem sổ, Chia bill | 1 | 1 (Báo nợ, Chia bill đã lên Production 9/12; trang xem sổ bỏ theo Q6) |
 | 30/11–6/12 | Thống kê, Tôi, Quyền riêng tư, CSV, mất mạng/gửi lỗi/sửa trùng, trang chủ + Chính sách quyền riêng tư (Google Publish) | 1 | 0,95 (Thống kê, Tôi, CSV, Xóa tài khoản đã lên Production 9/12; còn Google Publish: trang Chính sách chờ anh đối chiếu Data Access) |
 | Chen ngang 16–17/11 | Sửa Auth P0 (A1–A3, Q12 khoản cần xử lý): rà soát, phương án, bản vẽ, lõi thuần | 0,5 | 0,5 (Auth P0 lõi + Khoản cần xử lý + STK/cài đặt theo chủ xong, đã lên Production; iPhone 12 màn anh xác nhận ổn 9/12, không kèm ảnh) |
-| 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 0,85 (Cổng 1–3 xong 9/12; B1, U2, U5 đạt; Lỗi A gộp `main`; U3 để dành; còn Google Publish, soát lại hướng dẫn Safari theo số iOS) |
+| 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 0,95 (Cổng 1–3 xong 9/12; B1, U2, U5 đạt; Lỗi A gộp `main`; 10/12: Đăng xuất + chỉnh Xóa tài khoản lên Production, gia cố 46 hàm áp Staging và Production; U3 để dành; còn Google Publish, soát lại hướng dẫn Safari theo số iOS) |
 | 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 0 |
 | 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0 |
-| **Tổng** | | **11,5** | **9,3 = 81%** |
+| **Tổng** | | **11,5** | **9,4 = 82%** |
 
 - Thiết kế % = phần pha 1 xong ÷ 2. Code % = phần pha 2 xong ÷ 9.
 - Thời gian đã qua = (hôm nay − 13/10) ÷ 76 ngày (13/10 → 28/12).
@@ -49,19 +49,20 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 4. Trễ (ai giữ, mấy ngày) và việc đang chờ anh.
 5. Rủi ro sắp tới (bảng: việc, cần trước, vì sao).
 
-## Bản mới nhất (10/12/2026)
-**81%** (thiết kế 100%, code 77%) · thời gian đã qua 76% · **sớm khoảng 4 ngày**. Không đổi so với 9/12: từ 9/12 chưa có thay đổi nào mới lên Production.
+## Bản mới nhất (10/12/2026, chiều)
+**82%** (thiết kế 100%, code 78%) · thời gian đã qua 76% · **sớm khoảng 4 ngày**. Tăng 1 điểm so với sáng 10/12.
 
-Đã xong (9/12 → 10/12): chỉ kiểm tra, không gộp thêm.
-- Production khỏe (đọc, không ghi): sổ migration 5 dòng (tới `20261201000000`), `server_features` = `{ae1}`, 11 nhóm, 66 tên, 113 dòng sổ, khoản mới nhất 9/12 11:07 UTC, 0 khoản góp chờ xác nhận.
-- `main` = `2a1d488` (Lỗi A), Cloudflare thành công.
-- Các mục đã xong ở 9/12 (Cổng 1–3, Lỗi A, kiểm kê 46 hàm, iPhone 12 màn ổn) giữ nguyên.
+Đã xong (9/12 → 10/12):
+- **Đăng xuất** (anh đề xuất 10/12 sau khi lỡ chọn nhầm Gmail): nút ở màn Tôi cho tài khoản Google (khách không thấy), hộp hỏi giữa màn có hiện Gmail, chặn khi còn khoản chưa gửi, xóa bản lưu nhưng giữ STK và cài đặt theo chủ; Google luôn hiện bảng chọn tài khoản. Chỉnh trang Xóa tài khoản (luôn có "Những gì sẽ mất", Xuất CSV, chấm bước bấm qua lại). Đã lên Production: `main` = `0c5dbab`.
+- **Gia cố 46 hàm** (làm sớm hơn hẹn "sau chuyến", anh duyệt 10/12): migration chỉ đổi thuộc tính hàm; kiểm kê, bộ kiểm quyền siết, bộ hồi quy tiền trước/sau ra cùng từng con số (kiểm ngược bằng đột biến thì đỏ). Áp Staging 14:24, sao lưu Production, áp Production 15:02. Đọc lại cả hai nơi: 64/64 hàm DEFINER đúng `pg_catalog, pg_temp`, `rls_auto_enable` hết quyền gọi từ API, sổ migration 6 dòng, dữ liệu Production nguyên (113 dòng sổ, 11 nhóm). Gộp `main` = `0d011f4`.
+- Chân trang Production ghi `2a1d488` (anh xác nhận, sau đó lên `0c5dbab`).
+- Phản hồi nút tải hình QR trên iPhone XS Max: lưu được vào Thư viện, trạng thái "Đã chia sẻ" đúng; chỉ thiếu thông báo "đã lưu" của hệ thống (không đổi gì, tùy anh có muốn thêm dòng báo).
 
-Việc hoãn (anh chốt 9/12, sau chuyến Đà Lạt): B2, B3, Chia theo món, gia cố 46 hàm trên Production (trước 20/12 chỉ kiểm kê + thử Staging). U3 để nhánh `u3-toast`, không gộp.
+Việc hoãn sau chuyến Đà Lạt: B2, B3, Chia theo món. U3 để nhánh `u3-toast`, không gộp. (Gia cố 46 hàm đã chuyển sang xong.)
 
 Tiếp theo:
-- Claude: (nếu anh muốn) làm nút tải hình QR báo rõ hơn; trước 20/12 chuẩn bị migration 46 hàm trên Staging (Opus) + bộ hồi quy tiền; dựng lại tài liệu phát hành đã mất; sau chuyến: B2, B3, Chia theo món.
-- Anh: Google Publish + email liên hệ; chép bản sao lưu Production sang ổ thứ hai (xóa khỏi máy sau chuyến); kiểm chân trang Tôi ghi `2a1d488`; cho biết nút tải hình QR ở Báo nợ bấm trên máy nào, thấy gì.
+- Claude: tổng kết chuyến + xóa chuyến dọn hình (tuần 14–20/12); dựng lại tài liệu phát hành đã mất; nút tải hình QR báo rõ hơn (nếu anh muốn); sau chuyến: B2, B3, Chia theo món.
+- Anh: Google Publish + email liên hệ; chép bản sao lưu Production sang ổ thứ hai; `link` lại Staging trên máy (đang trỏ Production); đặt lại mật khẩu database Production hoặc xóa lịch sử PowerShell (mật khẩu nằm trong lệnh đã gõ); dùng thử Production sau khi áp.
 
 Trễ:
 - Google Publish (hạn 7/12): trễ 3 ngày, anh giữ.
@@ -71,14 +72,15 @@ Trễ:
 Đang chờ anh:
 - Google Publish, email liên hệ thật (từ 25/11)
 - Đối chiếu số S5 Thống kê (từ 23/11)
-- Xác nhận chân trang `2a1d488` (từ 9/12)
+- `link` lại Staging, xử lý mật khẩu database sau khi sao lưu (từ 10/12)
 
 Rủi ro:
 | Việc | Cần trước | Vì sao |
 |---|---|---|
 | Google Publish | trước mở cho người ngoài nhóm | chưa Publish thì chỉ email trong Test users đăng nhập được |
-| Gia cố 46 hàm trên Production | trước mở cho người ngoài nhóm | sửa hàm tiền: cần sao lưu, hồi quy, duyệt riêng |
-| Bản sao lưu Production chỉ một bản, ổ D không có khóa | ngay, rồi xóa sau chuyến | chứa dữ liệu thật của nhóm |
+| Bản sao lưu Production (`prod-2026-12-10.sql`, ~190 KB) chỉ một bản ở ổ D, chưa có khóa | ngay, rồi xóa sau chuyến | chứa dữ liệu thật của nhóm |
+| Mật khẩu database Production nằm trong lịch sử PowerShell | ngay | ai mở máy đọc được; đặt lại mật khẩu hoặc xóa tệp lịch sử |
+| Lệnh `db push` sau này lỡ nhầm đích (đang `link` Production) | trước lần `db push` kế | chỉ cần `link` lại Staging |
 | Thủ quỹ khách mất phiên (B2) | sau chuyến | nhóm thật đã có thủ quỹ Google; chỉ còn nhóm thử cũ |
 | Supabase Free (2 dự án tự ngủ) | 28/12 | giữ hoạt động hoặc lên Pro |
 | Pháp lý (chưa hỏi luật sư) | trước mở cho người ngoài nhóm bạn | Luật BVDLCN, STK |
@@ -102,6 +104,7 @@ Rủi ro:
 | 7/12 | 76% | 100% | 71% | 72% | sớm ~3 ngày |
 | 8/12 | 77% | 100% | 73% | 74% | sớm ~3 ngày |
 | 9/12 | 81% | 100% | 77% | 75% | sớm ~4 ngày |
-| 10/12 | 81% | 100% | 77% | 76% | sớm ~4 ngày |
+| 10/12 sáng | 81% | 100% | 77% | 76% | sớm ~4 ngày |
+| 10/12 chiều | 82% | 100% | 78% | 76% | sớm ~4 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).
