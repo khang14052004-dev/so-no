@@ -14,7 +14,7 @@ Phiên không có repo (vd chat claude.ai): gửi "Bản mới nhất" trong fil
 ## Cách tính %
 Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần; pha 1 thiết kế (13–25/10) 2 phần, pha 2 (26/10–28/12) 9 phần, tổng 11. **Từ 17/11 thêm 0,5 phần cho gói sửa Auth P0 (việc chen ngang 16–17/11), pha 2 thành 9,5, tổng 11,5**; vì vậy % từ 17/11 thấp hơn cách tính cũ khoảng 1 điểm. Việc "code xong, chờ anh thử máy thật" vẫn tính xong, kèm ghi chú.
 
-| Tuần | Gói việc | Trọng số | Xong 9/12 |
+| Tuần | Gói việc | Trọng số | Xong 10/12 |
 |---|---|---|---|
 | Pha 1 | Thiết kế: canvas, Design System, bàn giao | 2 | 2 |
 | 26/10–1/11 | Khung app, đăng nhập khách + Google, Giữ chỗ, thẻ mời + Zalo | 1 | 1 |
@@ -49,35 +49,29 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 4. Trễ (ai giữ, mấy ngày) và việc đang chờ anh.
 5. Rủi ro sắp tới (bảng: việc, cần trước, vì sao).
 
-## Bản mới nhất (9/12/2026)
-**81%** (thiết kế 100%, code 77%) · thời gian đã qua 75% · **sớm khoảng 4 ngày**.
-Lưu ý: bảng trọng số 27/11 → 9/12 được dựng lại từ các mốc tổng còn nhớ (7/12: 76%, 8/12: 77%) vì tài liệu trung gian bị mất khi môi trường làm việc của Claude bị thay; từng hàng có thể lệch ±0,05.
+## Bản mới nhất (10/12/2026)
+**81%** (thiết kế 100%, code 77%) · thời gian đã qua 76% · **sớm khoảng 4 ngày**. Không đổi so với 9/12: từ 9/12 chưa có thay đổi nào mới lên Production.
 
-Đã xong (8/12 → 9/12), **lên Production**:
-- **Cổng 1**: sao lưu Production (`pg_dump` public + auth/storage + 26 hình), thử phục hồi trên Postgres 17 (8/9 bảng khớp từng mã; `members` khớp mọi cột, mã tổng lệch chỉ do Windows in chữ "à"), `migration repair` 3 migration nền, áp `xoa_tai_khoan` (4 hàm Xóa tài khoản).
-- **C2**: `main` lên `6903cc9` (113 commit, fast-forward); chân trang Tôi ghi `6903cc9`; ghi thử và xóa khoản đạt.
-- **C3**: áp `sua_loi_ae` trên Production: sổ migration 5 dòng, `server_features` = `{ae1}`, cổng chặn app cũ có trên 11/11 bảng; dấu vân tay cấu trúc **Production = Staging, khớp 13/13 nhóm**; dữ liệu nhóm không đổi.
-- **Lỗi A** (link Cân đối khi chưa vào nhóm) đạt trên Staging, đã gộp `main` (`2a1d488`, Cloudflare thành công 14:01).
-- **U3** (toast che dòng Vai trò) làm hai lần, đo giả lập đạt; anh thấy lỗi gần như không ảnh hưởng nên **không gộp**, nhánh `u3-toast` giữ lại.
-- **Kiểm kê 46 hàm** `search_path` (chỉ đọc): không phải lỗ hổng, là chuẩn hóa; để sau chuyến.
-- **iPhone**: anh xác nhận **12 màn ổn** (21:46, không kèm ảnh; danh sách ở lịch sử trò chuyện).
-- Ổ D (BitLocker) kiểm tra: không có nguy cơ khóa, giữ nguyên theo anh.
+Đã xong (9/12 → 10/12): chỉ kiểm tra, không gộp thêm.
+- Production khỏe (đọc, không ghi): sổ migration 5 dòng (tới `20261201000000`), `server_features` = `{ae1}`, 11 nhóm, 66 tên, 113 dòng sổ, khoản mới nhất 9/12 11:07 UTC, 0 khoản góp chờ xác nhận.
+- `main` = `2a1d488` (Lỗi A), Cloudflare thành công.
+- Các mục đã xong ở 9/12 (Cổng 1–3, Lỗi A, kiểm kê 46 hàm, iPhone 12 màn ổn) giữ nguyên.
 
-Việc hoãn (anh chốt 9/12, sau chuyến Đà Lạt): B2 (mở lại tên thủ quỹ khách bằng mã một lần), B3 (dọn `photo_trash`), Chia theo món, gia cố 46 hàm trên Production (phải xong trước khi mở cho người ngoài nhóm bạn; trước 20/12 chỉ kiểm kê + thử Staging).
+Việc hoãn (anh chốt 9/12, sau chuyến Đà Lạt): B2, B3, Chia theo món, gia cố 46 hàm trên Production (trước 20/12 chỉ kiểm kê + thử Staging). U3 để nhánh `u3-toast`, không gộp.
 
 Tiếp theo:
-- Claude: dựng lại tài liệu phát hành; (nếu anh muốn) sửa nút tải hình QR báo rõ hơn; trước 20/12 chuẩn bị migration 46 hàm trên Staging (Opus) + bộ hồi quy tiền; sau chuyến: B2, B3, Chia theo món.
-- Anh: Google Publish + email liên hệ; chép bản sao lưu Production sang ổ thứ hai rồi xóa khỏi máy sau chuyến; kiểm chân trang Tôi ghi `2a1d488`.
+- Claude: (nếu anh muốn) làm nút tải hình QR báo rõ hơn; trước 20/12 chuẩn bị migration 46 hàm trên Staging (Opus) + bộ hồi quy tiền; dựng lại tài liệu phát hành đã mất; sau chuyến: B2, B3, Chia theo món.
+- Anh: Google Publish + email liên hệ; chép bản sao lưu Production sang ổ thứ hai (xóa khỏi máy sau chuyến); kiểm chân trang Tôi ghi `2a1d488`; cho biết nút tải hình QR ở Báo nợ bấm trên máy nào, thấy gì.
 
 Trễ:
-- Google Publish (hạn 7/12): trễ 2 ngày, anh giữ.
-- Chốt UI/flow A–E (hạn 29/11): trễ 10 ngày, anh giữ (nhiều mục đã hoãn sau chuyến).
-- Duyệt bàn giao Lịch và Vào nhóm: trễ ~46 ngày, đề xuất đóng.
+- Google Publish (hạn 7/12): trễ 3 ngày, anh giữ.
+- Chốt UI/flow A–E (hạn 29/11): trễ 11 ngày, anh giữ (nhiều mục đã hoãn sau chuyến).
+- Duyệt bàn giao Lịch và Vào nhóm: trễ ~47 ngày, đề xuất đóng.
 
 Đang chờ anh:
 - Google Publish, email liên hệ thật (từ 25/11)
 - Đối chiếu số S5 Thống kê (từ 23/11)
-- Xác nhận chân trang `2a1d488` sau lần gộp Lỗi A (từ 9/12)
+- Xác nhận chân trang `2a1d488` (từ 9/12)
 
 Rủi ro:
 | Việc | Cần trước | Vì sao |
@@ -108,5 +102,6 @@ Rủi ro:
 | 7/12 | 76% | 100% | 71% | 72% | sớm ~3 ngày |
 | 8/12 | 77% | 100% | 73% | 74% | sớm ~3 ngày |
 | 9/12 | 81% | 100% | 77% | 75% | sớm ~4 ngày |
+| 10/12 | 81% | 100% | 77% | 76% | sớm ~4 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).
