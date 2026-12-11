@@ -73,13 +73,13 @@ Trễ:
 Đang chờ anh:
 - Google Publish, email liên hệ thật (từ 25/11)
 - Đối chiếu số S5 Thống kê (từ 23/11)
-- Thử Tổng kết chuyến trên máy thật + duyệt gộp `main` (từ 11/12)
+- Duyệt gộp Tổng kết chuyến vào `main`; thử iPhone (Android đã thử đạt 11/12) (từ 11/12)
 - `link` lại Staging, xử lý mật khẩu database sau khi sao lưu (từ 10/12)
 
 Rủi ro:
 | Việc | Cần trước | Vì sao |
 |---|---|---|
-| Tổng kết chuyến chưa thử máy thật (CORS hình ký từ Storage trên canvas, bảng chia sẻ iPhone, camera zoom) | 20/12 (ngừng thêm tính năng) | chỉ mới thử giả lập; lỗi sẽ rơi vào cuối chuyến |
+| Tổng kết chuyến: anh đã thử trên Android (hình bill thật, đăng Instagram story, 11/12 16:27) đạt; còn iPhone (bảng chia sẻ) và camera zoom chưa thử | 20/12 (ngừng thêm tính năng) | iPhone chỉ cho gọi bảng chia sẻ ngay trong cú bấm |
 | Hình kẹp, mảnh giấy, logo ngân hàng, chữ DONE NHA có nguồn chưa rõ giấy phép | trước lên cửa hàng ứng dụng | nhãn hiệu và tài nguyên của bên khác |
 | Google Publish | trước mở cho người ngoài nhóm | chưa Publish thì chỉ email trong Test users đăng nhập được |
 | Bản sao lưu Production chỉ một bản ở ổ D, chưa có khóa | ngay, rồi xóa sau chuyến | chứa dữ liệu thật của nhóm |
