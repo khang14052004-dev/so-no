@@ -25,12 +25,12 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 | 9–15/11 | Tài khoản nhận tiền + VietQR | 0,4 | 0,4 (quét bằng app ngân hàng thật đạt 25/11) |
 | 16–22/11 | Sổ nợ tổng, Ghi nhanh, Ghi trả, Sổ riêng, kiểu D, Cấn trừ | 1 | 1 (đã gộp `main` 9/12; Cấn trừ và gộp nơi khỏi phạm vi, để sau chuyến) |
 | 23–29/11 | Báo nợ, trang xem sổ, Chia bill | 1 | 1 (Báo nợ, Chia bill đã lên Production 9/12; trang xem sổ bỏ theo Q6) |
-| 30/11–6/12 | Thống kê, Tôi, Quyền riêng tư, CSV, mất mạng/gửi lỗi/sửa trùng, trang chủ + Chính sách quyền riêng tư (Google Publish) | 1 | 0,95 (Thống kê, Tôi, CSV, Xóa tài khoản đã lên Production 9/12; còn Google Publish: trang Chính sách chờ anh đối chiếu Data Access) |
+| 30/11–6/12 | Thống kê, Tôi, Quyền riêng tư, CSV, mất mạng/gửi lỗi/sửa trùng, trang chủ + Chính sách quyền riêng tư (Google Publish) | 1 | 1 (Thống kê, Tôi, CSV, Xóa tài khoản đã lên Production 9/12; Google Publish xong 12/12) |
 | Chen ngang 16–17/11 | Sửa Auth P0 (A1–A3, Q12 khoản cần xử lý): rà soát, phương án, bản vẽ, lõi thuần | 0,5 | 0,5 (Auth P0 lõi + Khoản cần xử lý + STK/cài đặt theo chủ xong, đã lên Production; iPhone 12 màn anh xác nhận ổn 9/12, không kèm ảnh) |
-| 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 0,95 (Cổng 1–3 xong 9/12; B1, U2, U5 đạt; Lỗi A gộp `main`; 10/12: Đăng xuất + chỉnh Xóa tài khoản lên Production, gia cố 46 hàm áp Staging và Production; U3 để dành; còn Google Publish, soát lại hướng dẫn Safari theo số iOS) |
+| 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 0,98 (Cổng 1–3 xong 9/12; B1, U2, U5 đạt; Lỗi A gộp `main`; 10/12: Đăng xuất + chỉnh Xóa tài khoản lên Production, gia cố 46 hàm áp Staging và Production; U3 để dành; Google Publish xong 12/12; còn soát lại hướng dẫn Safari theo số iOS) |
 | 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 0,8 (Tổng kết chuyến code xong 10–11/12 trên `so-no-moi`, chưa gộp `main`, chưa thử máy thật; xóa chuyến dọn hình đã có từ 3/12; còn: anh duyệt, gộp `main`, thử iPhone/Android) |
 | 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,1 (làm sớm 11/12: canh khung hình bill, xem hình đại diện nhóm, thêm 14 loại khoản + bảng chọn, loại mới dùng lên đầu; còn hướng dẫn cài, tạo chuyến thật) |
-| **Tổng** | | **11,5** | **10,3 = 90%** |
+| **Tổng** | | **11,5** | **10,38 = 90%** |
 
 - Thiết kế % = phần pha 1 xong ÷ 2. Code % = phần pha 2 xong ÷ 9.
 - Thời gian đã qua = (hôm nay − 13/10) ÷ 76 ngày (13/10 → 28/12).
@@ -52,21 +52,22 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 ## Bản mới nhất (12/12/2026, sáng)
 > Tài liệu phát hành: `docs/phat-hanh-2026-12.md` (10/12).
 
-**90%** (thiết kế 100%, code 87%) · thời gian đã qua 79% · **sớm khoảng 8 ngày**. Tăng 1 điểm so với chiều 11/12.
+**90%** (thiết kế 100%, code 88%) · thời gian đã qua 79% · **sớm khoảng 8 ngày**. Tăng 1 điểm so với chiều 11/12.
 
 Đã xong (chiều 11/12 → 12/12), tất cả trên `so-no-moi` (Staging), CHƯA gộp `main`, không migration:
 - Canh khung hình bill (kéo, phóng) trước khi up ở Thêm khoản chi và Thêm hình bill.
 - Bấm vào hình đại diện nhóm để xem to (cả lúc đang sửa).
 - Loại khoản: 7 → 21 loại (phà, xăng xe, cầu đường, gửi xe, cà phê, trà sữa...), 6 sticker vẽ mới, ô "+" mở bảng chọn đủ loại; loại mới dùng lên đầu hàng. `npm test` 312 đạt, build đạt.
 - Tổng kết chuyến: anh thử Android đạt (đăng story).
+- **Google Publish xong (12/12 9:45):** trang Chính sách có email liên hệ; Branding điền trang chủ + Chính sách + 3 tên miền được phép; Audience chuyển In production, không logo nên khỏi xác minh. Anh thử đăng nhập bằng Gmail khác (ngoài Test users): vào được.
 
 Tiếp theo:
 - Claude: gộp Tổng kết chuyến + khóa zoom + canh khung + loại khoản vào `main` khi anh duyệt (Staging → anh duyệt → `main`); hướng dẫn cài, tạo chuyến Đà Lạt thật (21–28/12); ô tìm trong bảng loại khoản khi anh cần; sau chuyến: B2, B3, Chia theo món.
 - Anh: xem lại danh sách 21 loại khoản (đổi tên, bỏ, thêm); thử iPhone (Tổng kết, canh khung, camera zoom); Google Publish + email liên hệ; bảo mật bản sao lưu và mật khẩu database; `link` lại Staging.
 
-Trễ: Google Publish (hạn 7/12) trễ 5 ngày, anh giữ; chốt UI/flow A–E (hạn 29/11) trễ 13 ngày, anh giữ.
+Trễ: chốt UI/flow A–E (hạn 29/11) trễ 13 ngày, anh giữ.
 
-Đang chờ anh: Google Publish + email (từ 25/11); đối chiếu số S5 Thống kê (từ 23/11); duyệt gộp `main` + thử iPhone (từ 11/12); sao lưu, mật khẩu database, `link` lại Staging (từ 10/12).
+Đang chờ anh: đối chiếu số S5 Thống kê (từ 23/11); duyệt gộp `main` + thử iPhone (từ 11/12); sao lưu, mật khẩu database, `link` lại Staging (từ 10/12).
 
 Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, Google Publish, sao lưu một bản, mật khẩu trong lịch sử PowerShell, `db push` nhầm đích, Supabase Free trước 28/12, pháp lý).
 
@@ -92,6 +93,6 @@ Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, Google
 | 10/12 sáng | 81% | 100% | 77% | 76% | sớm ~4 ngày |
 | 10/12 chiều | 82% | 100% | 78% | 76% | sớm ~4 ngày |
 | 11/12 | 89% | 100% | 86% | 78% | sớm ~8 ngày |
-| 12/12 | 90% | 100% | 87% | 79% | sớm ~8 ngày |
+| 12/12 | 90% | 100% | 88% | 79% | sớm ~8 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).

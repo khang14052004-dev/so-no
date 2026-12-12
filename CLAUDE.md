@@ -610,6 +610,9 @@ Giao diện:
 - Nhóm thử còn thủ quỹ khách: `Thử tạo`, `Dalat 2027` (có 1 khoản góp đã xác nhận). Nhóm Đà Lạt thật có thủ quỹ Google.
 - Lỗi đã gặp 9/12: (1) môi trường làm việc của Claude bị thay giữa phiên, mọi tài liệu và commit CHƯA ĐẨY mất: **đẩy tài liệu lên GitHub ngay sau khi viết, đừng để dồn**. (2) bản xem trước của từng nhánh có địa chỉ riêng nên phiên đăng nhập (lưu theo địa chỉ) không dùng chung và Google chỉ quay về địa chỉ đã khai trong Redirect URLs: thử trên `so-no-moi`.
 
+## Chốt 12/12/2026
+- **Google Publish xong (anh làm 9:45):** màn đồng ý OAuth chuyển Testing → In production, user type External. Branding: trang chủ `/gioi-thieu`, Chính sách `/chinh-sach`, email liên hệ trong trang Chính sách, KHÔNG logo (nên không phải xác minh thương hiệu); Authorised domains gồm hai tên miền Supabase (Production, Staging) + `done-nha.pages.dev`. Data access chỉ openid/email/profile. Thử bằng Gmail ngoài Test users: đăng nhập được. Màn đồng ý vẫn hiện tên miền Supabase thay "Done Nha" tới khi xác minh thương hiệu (cần tên miền riêng; để sau chuyến). Có thể đưa về Testing từ trang Audience nếu cần.
+
 ## Lỗi đã gặp, đừng lặp lại
 - Biểu tượng Android (maskable): đừng đoán phần máy hiện ra. 2/11 em ghi "Samsung hiện 66%" mà chưa đo; ảnh chụp S24 3/11 cho thấy 87%, mặt khỉ ra nhỏ. Đo bằng cách khớp ảnh chụp màn hình chính với bản maskable ở nhiều mức cắt, rồi mới chỉnh.
 - SQL: so sánh `=`/`<>` với cột có thể NULL (vd thủ quỹ của nhóm không quỹ) ra NULL, `if not (...)` thành không chặn: lọt quyền (bắt được 2/11). Dùng `is distinct from` / `is not distinct from` và viết kiểm tra cho nhóm không quỹ. Ngược lại cũng lọt: `my_member(...) is distinct from thủ quỹ` với cả hai NULL ra false, nên người NGOÀI nhóm gọi được `set_fund_delegate`, `request_handover` trên nhóm không quỹ (bắt được 3/11). Luôn chặn `v_me is null` trước.
