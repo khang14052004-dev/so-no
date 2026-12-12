@@ -59,17 +59,18 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 - Bấm vào hình đại diện nhóm để xem to (cả lúc đang sửa).
 - Loại khoản: 7 → 21 loại (phà, xăng xe, cầu đường, gửi xe, cà phê, trà sữa...), 6 sticker vẽ mới, ô "+" mở bảng chọn đủ loại; loại mới dùng lên đầu hàng. `npm test` 312 đạt, build đạt.
 - Tổng kết chuyến: anh thử Android đạt (đăng story).
+- **Bảo mật xong (12/12 10:22):** xóa lịch sử PowerShell chứa mật khẩu database; nén thư mục sao lưu (dữ liệu 9/12 + 10/12 + hình bill) bằng WinRAR có mật khẩu, mã hóa tên tệp; có bản ở ổ C, thử giải nén đạt; đặt lại mật khẩu database Production. Còn: chép bản `.rar` lên OneDrive (nếu chưa), chụp bản sao lưu mới trước ~1/1 và sau chuyến.
 - **Google Publish xong (12/12 9:45):** trang Chính sách có email liên hệ; Branding điền trang chủ + Chính sách + 3 tên miền được phép; Audience chuyển In production, không logo nên khỏi xác minh. Anh thử đăng nhập bằng Gmail khác (ngoài Test users): vào được.
 
 Tiếp theo:
 - Claude: gộp Tổng kết chuyến + khóa zoom + canh khung + loại khoản vào `main` khi anh duyệt (Staging → anh duyệt → `main`); hướng dẫn cài, tạo chuyến Đà Lạt thật (21–28/12); ô tìm trong bảng loại khoản khi anh cần; sau chuyến: B2, B3, Chia theo món.
-- Anh: xem lại danh sách 21 loại khoản (đổi tên, bỏ, thêm); thử iPhone (Tổng kết, canh khung, camera zoom); bảo mật bản sao lưu và mật khẩu database; `link` lại Staging.
+- Anh: xem lại danh sách 21 loại khoản (đổi tên, bỏ, thêm); thử iPhone (Tổng kết, canh khung, camera zoom); `link` lại Staging.
 
 Trễ: chốt UI/flow A–E (hạn 29/11) trễ 13 ngày, anh giữ.
 
-Đang chờ anh: đối chiếu số S5 Thống kê (từ 23/11); duyệt gộp `main` + thử iPhone (từ 11/12); sao lưu, mật khẩu database, `link` lại Staging (từ 10/12).
+Đang chờ anh: đối chiếu số S5 Thống kê (từ 23/11); duyệt gộp `main` + thử iPhone (từ 11/12); `link` lại Staging (từ 10/12).
 
-Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, sao lưu một bản, mật khẩu trong lịch sử PowerShell, `db push` nhầm đích, Supabase Free trước 28/12, pháp lý).
+Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, `db push` nhầm đích, Supabase Free trước 28/12, pháp lý).
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
