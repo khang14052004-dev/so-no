@@ -14,7 +14,7 @@ Phiên không có repo (vd chat claude.ai): gửi "Bản mới nhất" trong fil
 ## Cách tính %
 Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần; pha 1 thiết kế (13–25/10) 2 phần, pha 2 (26/10–28/12) 9 phần, tổng 11. **Từ 17/11 thêm 0,5 phần cho gói sửa Auth P0 (việc chen ngang 16–17/11), pha 2 thành 9,5, tổng 11,5**; vì vậy % từ 17/11 thấp hơn cách tính cũ khoảng 1 điểm. Việc "code xong, chờ anh thử máy thật" vẫn tính xong, kèm ghi chú.
 
-| Tuần | Gói việc | Trọng số | Xong 11/12 |
+| Tuần | Gói việc | Trọng số | Xong 12/12 |
 |---|---|---|---|
 | Pha 1 | Thiết kế: canvas, Design System, bàn giao | 2 | 2 |
 | 26/10–1/11 | Khung app, đăng nhập khách + Google, Giữ chỗ, thẻ mời + Zalo | 1 | 1 |
@@ -29,8 +29,8 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 | Chen ngang 16–17/11 | Sửa Auth P0 (A1–A3, Q12 khoản cần xử lý): rà soát, phương án, bản vẽ, lõi thuần | 0,5 | 0,5 (Auth P0 lõi + Khoản cần xử lý + STK/cài đặt theo chủ xong, đã lên Production; iPhone 12 màn anh xác nhận ổn 9/12, không kèm ảnh) |
 | 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 0,95 (Cổng 1–3 xong 9/12; B1, U2, U5 đạt; Lỗi A gộp `main`; 10/12: Đăng xuất + chỉnh Xóa tài khoản lên Production, gia cố 46 hàm áp Staging và Production; U3 để dành; còn Google Publish, soát lại hướng dẫn Safari theo số iOS) |
 | 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 0,8 (Tổng kết chuyến code xong 10–11/12 trên `so-no-moi`, chưa gộp `main`, chưa thử máy thật; xóa chuyến dọn hình đã có từ 3/12; còn: anh duyệt, gộp `main`, thử iPhone/Android) |
-| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0 |
-| **Tổng** | | **11,5** | **10,2 = 89%** |
+| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,1 (làm sớm 11/12: canh khung hình bill, xem hình đại diện nhóm, thêm 14 loại khoản + bảng chọn, loại mới dùng lên đầu; còn hướng dẫn cài, tạo chuyến thật) |
+| **Tổng** | | **11,5** | **10,3 = 90%** |
 
 - Thiết kế % = phần pha 1 xong ÷ 2. Code % = phần pha 2 xong ÷ 9.
 - Thời gian đã qua = (hôm nay − 13/10) ÷ 76 ngày (13/10 → 28/12).
@@ -49,44 +49,26 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 4. Trễ (ai giữ, mấy ngày) và việc đang chờ anh.
 5. Rủi ro sắp tới (bảng: việc, cần trước, vì sao).
 
-## Bản mới nhất (11/12/2026, chiều)
+## Bản mới nhất (12/12/2026, sáng)
 > Tài liệu phát hành: `docs/phat-hanh-2026-12.md` (10/12).
 
-**89%** (thiết kế 100%, code 86%) · thời gian đã qua 78% · **sớm khoảng 8 ngày**. Tăng 7 điểm so với chiều 10/12 (chủ yếu do tuần 14–20/12 làm sớm: Tổng kết chuyến).
+**90%** (thiết kế 100%, code 87%) · thời gian đã qua 79% · **sớm khoảng 8 ngày**. Tăng 1 điểm so với chiều 11/12.
 
-Đã xong (10/12 chiều → 11/12), tất cả trên nhánh `so-no-moi` (Staging), CHƯA gộp `main`:
-- **Khóa phóng to trang bằng hai ngón** toàn app và **zoom camera khi chụp bill** (chụm hai ngón hoặc 1×/2×/3×).
-- **Tổng kết chuyến** (`/g/<id>/tong-ket`, ảnh story 1080×1920): làm lại nhiều vòng theo góp ý và Figma của anh: kiểu bìa sổ dán, tờ lịch tháng đi có kẹp (hình của anh), thẻ polaroid theo Figma 108:66, vé Tổng chi + hóa đơn nhỏ theo Figma 103:66, tiêu đề recap với dòng "ngày đi → ngày về" mũi tên gợn sóng (113:87), chọn tối đa 8 hình, hình nền tự up có lớp tối, kéo/xoay/phóng được từng hình, tiêu đề, vé, hóa đơn (thanh Cỡ/Xoay), nút Bước trước / Bước sau, Xếp lại, giữ nguyên chỉnh tay khi thoát ra vào lại (hình nền lưu trên máy). `npm test` 307 đạt, build đạt.
-- Xuất 8 ảnh mẫu (1–8 hình) gửi anh để dùng trên Figma; không đưa lên Figma được vì máy làm việc bị chặn tải lên Figma.
-
-Việc hoãn sau chuyến Đà Lạt: B2, B3, Chia theo món. U3 để nhánh `u3-toast`, không gộp.
+Đã xong (chiều 11/12 → 12/12), tất cả trên `so-no-moi` (Staging), CHƯA gộp `main`, không migration:
+- Canh khung hình bill (kéo, phóng) trước khi up ở Thêm khoản chi và Thêm hình bill.
+- Bấm vào hình đại diện nhóm để xem to (cả lúc đang sửa).
+- Loại khoản: 7 → 21 loại (phà, xăng xe, cầu đường, gửi xe, cà phê, trà sữa...), 6 sticker vẽ mới, ô "+" mở bảng chọn đủ loại; loại mới dùng lên đầu hàng. `npm test` 312 đạt, build đạt.
+- Tổng kết chuyến: anh thử Android đạt (đăng story).
 
 Tiếp theo:
-- Claude: gộp Tổng kết chuyến + khóa zoom vào `main` khi anh duyệt (qua Staging → anh duyệt → `main`; không có migration); hướng dẫn cài, tạo chuyến Đà Lạt thật (21–28/12); nút tải hình QR báo rõ hơn (nếu anh muốn); sau chuyến: B2, B3, Chia theo món. Anh nói khi cần chỉnh Tổng kết thêm.
-- Anh: thử Tổng kết trên điện thoại thật (nhất là iPhone: Chia sẻ hình, hình bill thật từ máy chủ); Google Publish + email liên hệ; chép bản sao lưu Production sang ổ thứ hai; `link` lại Staging; xử lý mật khẩu database trong lịch sử PowerShell.
+- Claude: gộp Tổng kết chuyến + khóa zoom + canh khung + loại khoản vào `main` khi anh duyệt (Staging → anh duyệt → `main`); hướng dẫn cài, tạo chuyến Đà Lạt thật (21–28/12); ô tìm trong bảng loại khoản khi anh cần; sau chuyến: B2, B3, Chia theo món.
+- Anh: xem lại danh sách 21 loại khoản (đổi tên, bỏ, thêm); thử iPhone (Tổng kết, canh khung, camera zoom); Google Publish + email liên hệ; bảo mật bản sao lưu và mật khẩu database; `link` lại Staging.
 
-Trễ:
-- Google Publish (hạn 7/12): trễ 4 ngày, anh giữ.
-- Chốt UI/flow A–E (hạn 29/11): trễ 12 ngày, anh giữ (nhiều mục đã hoãn sau chuyến).
-- Duyệt bàn giao Lịch và Vào nhóm: trễ ~48 ngày, đề xuất đóng.
+Trễ: Google Publish (hạn 7/12) trễ 5 ngày, anh giữ; chốt UI/flow A–E (hạn 29/11) trễ 13 ngày, anh giữ.
 
-Đang chờ anh:
-- Google Publish, email liên hệ thật (từ 25/11)
-- Đối chiếu số S5 Thống kê (từ 23/11)
-- Duyệt gộp Tổng kết chuyến vào `main`; thử iPhone (Android đã thử đạt 11/12) (từ 11/12)
-- `link` lại Staging, xử lý mật khẩu database sau khi sao lưu (từ 10/12)
+Đang chờ anh: Google Publish + email (từ 25/11); đối chiếu số S5 Thống kê (từ 23/11); duyệt gộp `main` + thử iPhone (từ 11/12); sao lưu, mật khẩu database, `link` lại Staging (từ 10/12).
 
-Rủi ro:
-| Việc | Cần trước | Vì sao |
-|---|---|---|
-| Tổng kết chuyến: anh đã thử trên Android (hình bill thật, đăng Instagram story, 11/12 16:27) đạt; còn iPhone (bảng chia sẻ) và camera zoom chưa thử | 20/12 (ngừng thêm tính năng) | iPhone chỉ cho gọi bảng chia sẻ ngay trong cú bấm |
-| Hình kẹp, mảnh giấy, logo ngân hàng, chữ DONE NHA có nguồn chưa rõ giấy phép | trước lên cửa hàng ứng dụng | nhãn hiệu và tài nguyên của bên khác |
-| Google Publish | trước mở cho người ngoài nhóm | chưa Publish thì chỉ email trong Test users đăng nhập được |
-| Bản sao lưu Production chỉ một bản ở ổ D, chưa có khóa | ngay, rồi xóa sau chuyến | chứa dữ liệu thật của nhóm |
-| Mật khẩu database Production nằm trong lịch sử PowerShell | ngay | ai mở máy đọc được; đặt lại mật khẩu hoặc xóa tệp lịch sử |
-| `db push` sau này lỡ nhầm đích (đang `link` Production) | trước lần `db push` kế | chỉ cần `link` lại Staging |
-| Supabase Free (2 dự án tự ngủ) | 28/12 | giữ hoạt động hoặc lên Pro |
-| Pháp lý (chưa hỏi luật sư) | trước mở cho người ngoài nhóm bạn | Luật BVDLCN, STK |
+Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, Google Publish, sao lưu một bản, mật khẩu trong lịch sử PowerShell, `db push` nhầm đích, Supabase Free trước 28/12, pháp lý).
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
@@ -110,5 +92,6 @@ Rủi ro:
 | 10/12 sáng | 81% | 100% | 77% | 76% | sớm ~4 ngày |
 | 10/12 chiều | 82% | 100% | 78% | 76% | sớm ~4 ngày |
 | 11/12 | 89% | 100% | 86% | 78% | sớm ~8 ngày |
+| 12/12 | 90% | 100% | 87% | 79% | sớm ~8 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).
