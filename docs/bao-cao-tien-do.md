@@ -63,13 +63,13 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 
 Tiếp theo:
 - Claude: gộp Tổng kết chuyến + khóa zoom + canh khung + loại khoản vào `main` khi anh duyệt (Staging → anh duyệt → `main`); hướng dẫn cài, tạo chuyến Đà Lạt thật (21–28/12); ô tìm trong bảng loại khoản khi anh cần; sau chuyến: B2, B3, Chia theo món.
-- Anh: xem lại danh sách 21 loại khoản (đổi tên, bỏ, thêm); thử iPhone (Tổng kết, canh khung, camera zoom); Google Publish + email liên hệ; bảo mật bản sao lưu và mật khẩu database; `link` lại Staging.
+- Anh: xem lại danh sách 21 loại khoản (đổi tên, bỏ, thêm); thử iPhone (Tổng kết, canh khung, camera zoom); bảo mật bản sao lưu và mật khẩu database; `link` lại Staging.
 
 Trễ: chốt UI/flow A–E (hạn 29/11) trễ 13 ngày, anh giữ.
 
 Đang chờ anh: đối chiếu số S5 Thống kê (từ 23/11); duyệt gộp `main` + thử iPhone (từ 11/12); sao lưu, mật khẩu database, `link` lại Staging (từ 10/12).
 
-Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, Google Publish, sao lưu một bản, mật khẩu trong lịch sử PowerShell, `db push` nhầm đích, Supabase Free trước 28/12, pháp lý).
+Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, sao lưu một bản, mật khẩu trong lịch sử PowerShell, `db push` nhầm đích, Supabase Free trước 28/12, pháp lý).
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
