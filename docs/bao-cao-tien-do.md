@@ -59,7 +59,7 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 - Bấm vào hình đại diện nhóm để xem to (cả lúc đang sửa).
 - Loại khoản: 7 → 21 loại (phà, xăng xe, cầu đường, gửi xe, cà phê, trà sữa...), 6 sticker vẽ mới, ô "+" mở bảng chọn đủ loại; loại mới dùng lên đầu hàng. `npm test` 312 đạt, build đạt.
 - Tổng kết chuyến: anh thử Android đạt (đăng story).
-- **Bảo mật xong (12/12 10:22):** xóa lịch sử PowerShell chứa mật khẩu database; nén thư mục sao lưu (dữ liệu 9/12 + 10/12 + hình bill) bằng WinRAR có mật khẩu, mã hóa tên tệp; có bản ở ổ C, thử giải nén đạt; đặt lại mật khẩu database Production. Còn: chép bản `.rar` lên OneDrive (nếu chưa), chụp bản sao lưu mới trước ~1/1 và sau chuyến.
+- **Bảo mật xong (12/12 10:22):** xóa lịch sử PowerShell chứa mật khẩu database; nén thư mục sao lưu (dữ liệu 9/12 + 10/12 + hình bill) bằng WinRAR có mật khẩu, mã hóa tên tệp; có bản ở ổ C, thử giải nén đạt; đặt lại mật khẩu database Production. Đã chép lên OneDrive. Còn: chụp bản sao lưu mới trước ~1/1 và sau chuyến.
 - **Google Publish xong (12/12 9:45):** trang Chính sách có email liên hệ; Branding điền trang chủ + Chính sách + 3 tên miền được phép; Audience chuyển In production, không logo nên khỏi xác minh. Anh thử đăng nhập bằng Gmail khác (ngoài Test users): vào được.
 
 Tiếp theo:
