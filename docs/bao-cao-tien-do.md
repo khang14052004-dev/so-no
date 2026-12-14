@@ -49,28 +49,29 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 4. Trễ (ai giữ, mấy ngày) và việc đang chờ anh.
 5. Rủi ro sắp tới (bảng: việc, cần trước, vì sao).
 
-## Bản mới nhất (12/12/2026, sáng)
+## Bản mới nhất (14/12/2026, sáng thứ Hai)
 > Tài liệu phát hành: `docs/phat-hanh-2026-12.md` (10/12).
 
-**90%** (thiết kế 100%, code 88%) · thời gian đã qua 79% · **sớm khoảng 8 ngày**. Tăng 1 điểm so với chiều 11/12.
+**90%** (thiết kế 100%, code 88%) · thời gian đã qua 82% · **sớm khoảng 7 ngày**. Không đổi so với 12/12 vì cuối tuần chưa có commit mới; khoảng sớm giảm ~1 ngày do thời gian trôi.
 
-Đã xong (chiều 11/12 → 12/12), tất cả trên `so-no-moi` (Staging), CHƯA gộp `main`, không migration:
-- Canh khung hình bill (kéo, phóng) trước khi up ở Thêm khoản chi và Thêm hình bill.
-- Bấm vào hình đại diện nhóm để xem to (cả lúc đang sửa).
-- Loại khoản: 7 → 21 loại (phà, xăng xe, cầu đường, gửi xe, cà phê, trà sữa...), 6 sticker vẽ mới, ô "+" mở bảng chọn đủ loại; loại mới dùng lên đầu hàng. `npm test` 312 đạt, build đạt.
-- Tổng kết chuyến: anh thử Android đạt (đăng story).
-- **Bảo mật xong (12/12 10:22):** xóa lịch sử PowerShell chứa mật khẩu database; nén thư mục sao lưu (dữ liệu 9/12 + 10/12 + hình bill) bằng WinRAR có mật khẩu, mã hóa tên tệp; có bản ở ổ C, thử giải nén đạt; đặt lại mật khẩu database Production. Đã chép lên OneDrive. Còn: chụp bản sao lưu mới trước ~1/1 và sau chuyến.
-- **Google Publish xong (12/12 9:45):** trang Chính sách có email liên hệ; Branding điền trang chủ + Chính sách + 3 tên miền được phép; Audience chuyển In production, không logo nên khỏi xác minh. Anh thử đăng nhập bằng Gmail khác (ngoài Test users): vào được.
+Đã xong (12/12 → 14/12): chỉ phần bảo mật và Google Publish đã ghi ở bản 12/12 (Publish, khóa bản sao lưu bằng mật khẩu và chép lên OneDrive, đặt lại mật khẩu database Production). `main` vẫn `0d011f4`; `so-no-moi` vẫn `73b4653`; không đổi database.
 
-Tiếp theo:
-- Claude: gộp Tổng kết chuyến + khóa zoom + canh khung + loại khoản vào `main` khi anh duyệt (Staging → anh duyệt → `main`); hướng dẫn cài, tạo chuyến Đà Lạt thật (21–28/12); ô tìm trong bảng loại khoản khi anh cần; sau chuyến: B2, B3, Chia theo món.
-- Anh: xem lại danh sách 21 loại khoản (đổi tên, bỏ, thêm); thử iPhone (Tổng kết, canh khung, camera zoom); `link` lại Staging.
+Việc của anh và lý do:
+| Việc | Mục đích | Cần trước |
+|---|---|---|
+| Thử iPhone: Tổng kết (bảng chia sẻ), canh khung hình, camera zoom | iPhone khác Android ở bảng chia sẻ; cả nhóm Đà Lạt dùng iPhone | 20/12 |
+| Xem lại 21 loại khoản (đổi tên, bỏ, thêm) | Em đoán chủ đề, anh biết nhóm hay chi gì | 20/12 |
+| Duyệt gộp Tổng kết, khóa zoom, canh khung, loại khoản vào `main` | Đưa lên Production; em không tự gộp vì có dữ liệu thật | 20/12 |
+| Đối chiếu số Thống kê với Sổ nợ và Số dư | Em chỉ kiểm bằng giả lập; số tiền sai là mất lòng tin | Đang chờ từ 23/11 |
+| `link` lại Staging | Máy anh đang trỏ Production, `db push` lần sau dễ nhầm | Trước lần `db push` kế |
+| Chọn Supabase Free hay lên Pro | Free tự ngủ khi ít hoạt động | 28/12 |
+| Hỏi luật sư về dữ liệu cá nhân | Em chỉ suy luận từ văn bản luật | Trước khi mở cho người ngoài nhóm bạn |
 
-Trễ: chốt UI/flow A–E (hạn 29/11) trễ 13 ngày, anh giữ.
+Tiếp theo (Claude): gộp tính năng mới vào `main` khi anh duyệt (Staging → anh duyệt → `main`); hướng dẫn cài app (thanh nhắc cài, hướng dẫn iPhone có hình, soát chữ Safari theo số iOS); tạo chuyến Đà Lạt thật (21–28/12); chụp bản sao lưu mới khoảng 1/1 và sau chuyến. Sau chuyến: B2, B3, Chia theo món, ô tìm trong bảng loại khoản.
 
-Đang chờ anh: đối chiếu số S5 Thống kê (từ 23/11); duyệt gộp `main` + thử iPhone (từ 11/12); `link` lại Staging (từ 10/12).
+Trễ: chốt UI/flow A–E (hạn 29/11) trễ 15 ngày, anh giữ (nhiều mục đã hoãn sau chuyến, đề xuất đóng).
 
-Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, `db push` nhầm đích, Supabase Free trước 28/12, pháp lý).
+Rủi ro: iPhone chưa thử, còn 6 ngày tới mốc ngừng thêm tính năng 20/12 (iPhone chỉ cho gọi bảng chia sẻ ngay trong cú bấm); nguồn hình kẹp, mảnh giấy, logo ngân hàng, chữ DONE NHA chưa rõ giấy phép (trước lên cửa hàng ứng dụng); Supabase Free trước 28/12; pháp lý chưa hỏi luật sư; Supabase bảo trì 15/12 21:15–22:15.
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
@@ -95,5 +96,6 @@ Rủi ro: như bản 11/12 (iPhone chưa thử, nguồn hình kẹp/logo, `db pu
 | 10/12 chiều | 82% | 100% | 78% | 76% | sớm ~4 ngày |
 | 11/12 | 89% | 100% | 86% | 78% | sớm ~8 ngày |
 | 12/12 | 90% | 100% | 88% | 79% | sớm ~8 ngày |
+| 14/12 | 90% | 100% | 88% | 82% | sớm ~7 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).
