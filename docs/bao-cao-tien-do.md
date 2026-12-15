@@ -14,7 +14,7 @@ Phiên không có repo (vd chat claude.ai): gửi "Bản mới nhất" trong fil
 ## Cách tính %
 Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần; pha 1 thiết kế (13–25/10) 2 phần, pha 2 (26/10–28/12) 9 phần, tổng 11. **Từ 17/11 thêm 0,5 phần cho gói sửa Auth P0 (việc chen ngang 16–17/11), pha 2 thành 9,5, tổng 11,5**; vì vậy % từ 17/11 thấp hơn cách tính cũ khoảng 1 điểm. Việc "code xong, chờ anh thử máy thật" vẫn tính xong, kèm ghi chú.
 
-| Tuần | Gói việc | Trọng số | Xong 12/12 |
+| Tuần | Gói việc | Trọng số | Xong 15/12 |
 |---|---|---|---|
 | Pha 1 | Thiết kế: canvas, Design System, bàn giao | 2 | 2 |
 | 26/10–1/11 | Khung app, đăng nhập khách + Google, Giữ chỗ, thẻ mời + Zalo | 1 | 1 |
@@ -27,10 +27,10 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 | 23–29/11 | Báo nợ, trang xem sổ, Chia bill | 1 | 1 (Báo nợ, Chia bill đã lên Production 9/12; trang xem sổ bỏ theo Q6) |
 | 30/11–6/12 | Thống kê, Tôi, Quyền riêng tư, CSV, mất mạng/gửi lỗi/sửa trùng, trang chủ + Chính sách quyền riêng tư (Google Publish) | 1 | 1 (Thống kê, Tôi, CSV, Xóa tài khoản đã lên Production 9/12; Google Publish xong 12/12) |
 | Chen ngang 16–17/11 | Sửa Auth P0 (A1–A3, Q12 khoản cần xử lý): rà soát, phương án, bản vẽ, lõi thuần | 0,5 | 0,5 (Auth P0 lõi + Khoản cần xử lý + STK/cài đặt theo chủ xong, đã lên Production; iPhone 12 màn anh xác nhận ổn 9/12, không kèm ảnh) |
-| 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 0,98 (Cổng 1–3 xong 9/12; B1, U2, U5 đạt; Lỗi A gộp `main`; 10/12: Đăng xuất + chỉnh Xóa tài khoản lên Production, gia cố 46 hàm áp Staging và Production; U3 để dành; Google Publish xong 12/12; còn soát lại hướng dẫn Safari theo số iOS) |
+| 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 1 (Cổng 1–3 xong 9/12; Lỗi A gộp `main`; Đăng xuất, gia cố 46 hàm lên Production 10/12; Google Publish 12/12; hướng dẫn Safari sửa theo iPhone thật 15/12; U3 để dành) |
 | 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 0,8 (Tổng kết chuyến code xong 10–11/12 trên `so-no-moi`, chưa gộp `main`, chưa thử máy thật; xóa chuyến dọn hình đã có từ 3/12; còn: anh duyệt, gộp `main`, thử iPhone/Android) |
-| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,1 (làm sớm 11/12: canh khung hình bill, xem hình đại diện nhóm, thêm 14 loại khoản + bảng chọn, loại mới dùng lên đầu; còn hướng dẫn cài, tạo chuyến thật) |
-| **Tổng** | | **11,5** | **10,38 = 90%** |
+| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,2 (làm sớm 11–15/12: canh khung hình bill, hình đại diện nhóm, 21 loại khoản, hướng dẫn cài iPhone theo máy thật; còn thanh nhắc cài trên Production, tạo chuyến Đà Lạt thật) |
+| **Tổng** | | **11,5** | **10,50 = 91%** |
 
 - Thiết kế % = phần pha 1 xong ÷ 2. Code % = phần pha 2 xong ÷ 9.
 - Thời gian đã qua = (hôm nay − 13/10) ÷ 76 ngày (13/10 → 28/12).
@@ -49,29 +49,42 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 4. Trễ (ai giữ, mấy ngày) và việc đang chờ anh.
 5. Rủi ro sắp tới (bảng: việc, cần trước, vì sao).
 
-## Bản mới nhất (14/12/2026, sáng thứ Hai)
+## Bản mới nhất (15/12/2026, 13:45 thứ Ba)
 > Tài liệu phát hành: `docs/phat-hanh-2026-12.md` (10/12).
 
-**90%** (thiết kế 100%, code 88%) · thời gian đã qua 82% · **sớm khoảng 7 ngày**. Không đổi so với 12/12 vì cuối tuần chưa có commit mới; khoảng sớm giảm ~1 ngày do thời gian trôi.
+**91%** (thiết kế 100%, code 89%) · thời gian đã qua 83% · **sớm khoảng 6 ngày**.
 
-Đã xong (12/12 → 14/12): chỉ phần bảo mật và Google Publish đã ghi ở bản 12/12 (Publish, khóa bản sao lưu bằng mật khẩu và chép lên OneDrive, đặt lại mật khẩu database Production). `main` vẫn `0d011f4`; `so-no-moi` vẫn `73b4653`; không đổi database.
+Đã xong (14/12 → 15/12, tất cả trên `so-no-moi` + Staging, CHƯA gộp `main`):
+- Chuông + màn Thông báo (Cần bạn / Mới cập nhật, tìm, lọc nhóm); số việc mới + dấu "Mới" trong nhóm; tiêu đề 6 màn gốc cùng hàng.
+- Hướng dẫn thêm vào màn hình chính sửa theo iPhone thật (Chrome 3 bước, Safari 4 bước).
+- Thẻ Số dư thu gọn / mở rộng theo Figma anh duyệt (tiến trình Khóa → Chuyển → Xác nhận, icon nét mảnh).
+- Chi tiết khoản chi: Lịch sử thay đổi; Gửi đề nghị sửa TRONG APP (migration `de_nghi_sua`, đã có trên Staging): người được nhờ thấy ở Thông báo, khung đầu màn nhóm, nhãn trên thẻ, dòng in đậm + số đỏ ở danh sách nhóm; Bỏ qua kèm câu trả lời; người gửi rút lại được.
+- `main` vẫn `0d011f4`; Production chưa có migration `de_nghi_sua`.
 
-Việc của anh và lý do:
+Việc của anh:
 | Việc | Mục đích | Cần trước |
 |---|---|---|
-| Thử iPhone: Tổng kết (bảng chia sẻ), canh khung hình, camera zoom | iPhone khác Android ở bảng chia sẻ; cả nhóm Đà Lạt dùng iPhone | 20/12 |
-| Xem lại 21 loại khoản (đổi tên, bỏ, thêm) | Em đoán chủ đề, anh biết nhóm hay chi gì | 20/12 |
-| Duyệt gộp Tổng kết, khóa zoom, canh khung, loại khoản vào `main` | Đưa lên Production; em không tự gộp vì có dữ liệu thật | 20/12 |
-| Đối chiếu số Thống kê với Sổ nợ và Số dư | Em chỉ kiểm bằng giả lập; số tiền sai là mất lòng tin | Đang chờ từ 23/11 |
-| `link` lại Staging | Máy anh đang trỏ Production, `db push` lần sau dễ nhầm | Trước lần `db push` kế |
+| Thử trên Staging bằng 2 tài khoản: đề nghị sửa, Thông báo, thẻ Số dư | Phần gọi máy chủ mới chỉ thử bằng giả lập | 18/12 |
+| Thử iPhone: Tổng kết (bảng chia sẻ), canh khung hình, camera zoom | Cả nhóm Đà Lạt dùng iPhone | 18/12 |
+| Duyệt gộp `so-no-moi` vào `main` + đẩy migration `de_nghi_sua` lên Production (sao lưu trước) | Nhiều tính năng mới chỉ nằm ở Staging | 20/12 |
+| Xem lại 21 loại khoản | Em đoán chủ đề | 20/12 |
+| Đối chiếu số Thống kê với Sổ nợ và Số dư | Em chỉ kiểm bằng giả lập | Chờ từ 23/11 |
+| `link` lại Staging sau mỗi lần đẩy Production | Tránh `db push` nhầm | Trước lần `db push` kế |
 | Chọn Supabase Free hay lên Pro | Free tự ngủ khi ít hoạt động | 28/12 |
 | Hỏi luật sư về dữ liệu cá nhân | Em chỉ suy luận từ văn bản luật | Trước khi mở cho người ngoài nhóm bạn |
 
-Tiếp theo (Claude): gộp tính năng mới vào `main` khi anh duyệt (Staging → anh duyệt → `main`); hướng dẫn cài app (thanh nhắc cài, hướng dẫn iPhone có hình, soát chữ Safari theo số iOS); tạo chuyến Đà Lạt thật (21–28/12); chụp bản sao lưu mới khoảng 1/1 và sau chuyến. Sau chuyến: B2, B3, Chia theo món, ô tìm trong bảng loại khoản.
+Tiếp theo (Claude, Opus): sửa lỗi anh thử Staging → soạn kế hoạch gộp `main` (thứ tự: sao lưu, `db push` Production `de_nghi_sua`, gộp code, kiểm chỉ đọc) → 21–28/12 thanh nhắc cài trên Production, tạo chuyến Đà Lạt thật, sao lưu khoảng 1/1. Sau chuyến: B2, B3, Chia theo món, thông báo đẩy, ô tìm loại khoản.
 
-Trễ: chốt UI/flow A–E (hạn 29/11) trễ 15 ngày, anh giữ (nhiều mục đã hoãn sau chuyến, đề xuất đóng).
+Trễ: chốt UI/flow A–E (hạn 29/11) trễ 16 ngày, anh giữ (đề xuất đóng, phần còn lại đã hoãn sau chuyến).
 
-Rủi ro: iPhone chưa thử, còn 6 ngày tới mốc ngừng thêm tính năng 20/12 (iPhone chỉ cho gọi bảng chia sẻ ngay trong cú bấm); nguồn hình kẹp, mảnh giấy, logo ngân hàng, chữ DONE NHA chưa rõ giấy phép (trước lên cửa hàng ứng dụng); Supabase Free trước 28/12; pháp lý chưa hỏi luật sư; Supabase bảo trì 15/12 21:15–22:15.
+Rủi ro:
+| Việc | Cần trước | Vì sao |
+|---|---|---|
+| Gộp `main` một lượng lớn (Tổng kết, Thông báo, Số dư, đề nghị sửa) | 20/12 | Còn 5 ngày tới ngừng thêm tính năng; càng dồn càng khó soát |
+| Migration `de_nghi_sua` lên Production | Cùng lúc gộp `main` | App mới tự nhận máy chủ chưa có thì dùng cách gửi tin, nhưng nên đẩy trước khi đi |
+| iPhone chưa thử Tổng kết, camera | 18/12 | iPhone chỉ cho gọi bảng chia sẻ ngay trong cú bấm |
+| Supabase bảo trì tối nay 21:15–22:15 | 15/12 | Đừng thử hay đẩy gì giờ đó |
+| Giấy phép hình kẹp, mảnh giấy, logo ngân hàng, icon nét, chữ DONE NHA | Trước lên cửa hàng ứng dụng | Nguồn chưa rõ |
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
@@ -97,5 +110,6 @@ Rủi ro: iPhone chưa thử, còn 6 ngày tới mốc ngừng thêm tính năng
 | 11/12 | 89% | 100% | 86% | 78% | sớm ~8 ngày |
 | 12/12 | 90% | 100% | 88% | 79% | sớm ~8 ngày |
 | 14/12 | 90% | 100% | 88% | 82% | sớm ~7 ngày |
+| 15/12 | 91% | 100% | 89% | 83% | sớm ~6 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).
