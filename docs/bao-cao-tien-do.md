@@ -59,13 +59,13 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 - Hướng dẫn thêm vào màn hình chính sửa theo iPhone thật (Chrome 3 bước, Safari 4 bước).
 - Thẻ Số dư thu gọn / mở rộng theo Figma anh duyệt (tiến trình Khóa → Chuyển → Xác nhận, icon nét mảnh).
 - Chi tiết khoản chi: Lịch sử thay đổi; Gửi đề nghị sửa TRONG APP (migration `de_nghi_sua`, đã có trên Staging): người được nhờ thấy ở Thông báo, khung đầu màn nhóm, nhãn trên thẻ, dòng in đậm + số đỏ ở danh sách nhóm; Bỏ qua kèm câu trả lời; người gửi rút lại được.
-- `main` vẫn `0d011f4`; Production chưa có migration `de_nghi_sua`.
+- **Chiều 15/12 (14:00–14:15): đã lên Production.** Sao lưu Production (`prod-2026-12-15.sql`, 232 KB) → anh `db push` migration `de_nghi_sua` (dry-run đúng Production, đúng 1 file) → em đọc lại: 7 migration, `server_features` có `fix1`, RLS + cổng chặn app cũ + quyền 4 hàm đúng → gộp `so-no-moi` vào `main` (`0d011f4` → `8f44970`, 48 commit, fast-forward). Anh đã `link` lại Staging và xóa lịch sử PowerShell; chưa đặt lại mật khẩu database (anh quyết).
 
 Việc của anh:
 | Việc | Mục đích | Cần trước |
 |---|---|---|
 | Thử trên Staging bằng 2 tài khoản: đề nghị sửa, Thông báo, thẻ Số dư | Phần gọi máy chủ mới chỉ thử bằng giả lập | 18/12 |
-| Duyệt gộp `so-no-moi` vào `main` + đẩy migration `de_nghi_sua` lên Production (sao lưu trước) | Nhiều tính năng mới chỉ nằm ở Staging | 20/12 |
+| Thử app trên `done-nha.pages.dev` sau khi gộp (nhóm thử, không dùng nhóm Đà Lạt thật) | Xác nhận bản Production chạy ổn | 16/12 |
 | Xem lại 21 loại khoản | Em đoán chủ đề | 20/12 |
 | Đối chiếu số Thống kê với Sổ nợ và Số dư | Em chỉ kiểm bằng giả lập | Chờ từ 23/11 |
 | `link` lại Staging sau mỗi lần đẩy Production | Tránh `db push` nhầm | Trước lần `db push` kế |
