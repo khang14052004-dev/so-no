@@ -28,9 +28,9 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 | 30/11–6/12 | Thống kê, Tôi, Quyền riêng tư, CSV, mất mạng/gửi lỗi/sửa trùng, trang chủ + Chính sách quyền riêng tư (Google Publish) | 1 | 1 (Thống kê, Tôi, CSV, Xóa tài khoản đã lên Production 9/12; Google Publish xong 12/12) |
 | Chen ngang 16–17/11 | Sửa Auth P0 (A1–A3, Q12 khoản cần xử lý): rà soát, phương án, bản vẽ, lõi thuần | 0,5 | 0,5 (Auth P0 lõi + Khoản cần xử lý + STK/cài đặt theo chủ xong, đã lên Production; iPhone 12 màn anh xác nhận ổn 9/12, không kèm ảnh) |
 | 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 1 (Cổng 1–3 xong 9/12; Lỗi A gộp `main`; Đăng xuất, gia cố 46 hàm lên Production 10/12; Google Publish 12/12; hướng dẫn Safari sửa theo iPhone thật 15/12; U3 để dành) |
-| 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 0,8 (Tổng kết chuyến code xong 10–11/12 trên `so-no-moi`, chưa gộp `main`, chưa thử máy thật; xóa chuyến dọn hình đã có từ 3/12; còn: anh duyệt, gộp `main`, thử iPhone/Android) |
+| 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 0,9 (Tổng kết chuyến code xong 10–11/12, anh thử iPhone đạt 15/12; xóa chuyến dọn hình có từ 3/12; còn: gộp `main`) |
 | 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,2 (làm sớm 11–15/12: canh khung hình bill, hình đại diện nhóm, 21 loại khoản, hướng dẫn cài iPhone theo máy thật; còn thanh nhắc cài trên Production, tạo chuyến Đà Lạt thật) |
-| **Tổng** | | **11,5** | **10,50 = 91%** |
+| **Tổng** | | **11,5** | **10,60 = 92%** |
 
 - Thiết kế % = phần pha 1 xong ÷ 2. Code % = phần pha 2 xong ÷ 9.
 - Thời gian đã qua = (hôm nay − 13/10) ÷ 76 ngày (13/10 → 28/12).
@@ -52,7 +52,7 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 ## Bản mới nhất (15/12/2026, 13:45 thứ Ba)
 > Tài liệu phát hành: `docs/phat-hanh-2026-12.md` (10/12).
 
-**91%** (thiết kế 100%, code 89%) · thời gian đã qua 83% · **sớm khoảng 6 ngày**.
+**92%** (thiết kế 100%, code 91%) · thời gian đã qua 83% · **sớm khoảng 7 ngày**. (Sửa 13:50: anh báo sáng 15/12 đã thử iPhone bằng hình, Tổng kết, canh khung, camera đều ổn.)
 
 Đã xong (14/12 → 15/12, tất cả trên `so-no-moi` + Staging, CHƯA gộp `main`):
 - Chuông + màn Thông báo (Cần bạn / Mới cập nhật, tìm, lọc nhóm); số việc mới + dấu "Mới" trong nhóm; tiêu đề 6 màn gốc cùng hàng.
@@ -65,7 +65,6 @@ Việc của anh:
 | Việc | Mục đích | Cần trước |
 |---|---|---|
 | Thử trên Staging bằng 2 tài khoản: đề nghị sửa, Thông báo, thẻ Số dư | Phần gọi máy chủ mới chỉ thử bằng giả lập | 18/12 |
-| Thử iPhone: Tổng kết (bảng chia sẻ), canh khung hình, camera zoom | Cả nhóm Đà Lạt dùng iPhone | 18/12 |
 | Duyệt gộp `so-no-moi` vào `main` + đẩy migration `de_nghi_sua` lên Production (sao lưu trước) | Nhiều tính năng mới chỉ nằm ở Staging | 20/12 |
 | Xem lại 21 loại khoản | Em đoán chủ đề | 20/12 |
 | Đối chiếu số Thống kê với Sổ nợ và Số dư | Em chỉ kiểm bằng giả lập | Chờ từ 23/11 |
@@ -82,7 +81,6 @@ Rủi ro:
 |---|---|---|
 | Gộp `main` một lượng lớn (Tổng kết, Thông báo, Số dư, đề nghị sửa) | 20/12 | Còn 5 ngày tới ngừng thêm tính năng; càng dồn càng khó soát |
 | Migration `de_nghi_sua` lên Production | Cùng lúc gộp `main` | App mới tự nhận máy chủ chưa có thì dùng cách gửi tin, nhưng nên đẩy trước khi đi |
-| iPhone chưa thử Tổng kết, camera | 18/12 | iPhone chỉ cho gọi bảng chia sẻ ngay trong cú bấm |
 | Supabase bảo trì tối nay 21:15–22:15 | 15/12 | Đừng thử hay đẩy gì giờ đó |
 | Giấy phép hình kẹp, mảnh giấy, logo ngân hàng, icon nét, chữ DONE NHA | Trước lên cửa hàng ứng dụng | Nguồn chưa rõ |
 
@@ -110,6 +108,6 @@ Rủi ro:
 | 11/12 | 89% | 100% | 86% | 78% | sớm ~8 ngày |
 | 12/12 | 90% | 100% | 88% | 79% | sớm ~8 ngày |
 | 14/12 | 90% | 100% | 88% | 82% | sớm ~7 ngày |
-| 15/12 | 91% | 100% | 89% | 83% | sớm ~6 ngày |
+| 15/12 | 92% | 100% | 91% | 83% | sớm ~7 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).
