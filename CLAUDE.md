@@ -639,3 +639,8 @@ Giao diện:
 - **Đăng xuất** (anh đề xuất, làm trên nhánh `dang-xuat`, gộp `main` = `0c5dbab`): chỉ tài khoản Google thấy; hộp hỏi giữa màn, hiện Gmail; chặn khi còn khoản chưa gửi; xóa bản lưu, GIỮ STK và cài đặt theo chủ; Google luôn hiện bảng chọn tài khoản (`prompt=select_account`). Trang Xóa tài khoản: luôn có chặng "Không thể hoàn tác", Xuất CSV nhỏ, chấm bước bấm qua lại.
 - **Gia cố 46 hàm đã áp cả Staging (14:24) lẫn Production (15:02)**, sớm hơn hẹn "sau chuyến" vì anh duyệt làm luôn sau khi kiểm kê cho thấy chỉ là chuẩn hóa. Có sao lưu `pg_dump -n public` trước (`D:\done-nha-backup\prod-2026-12-10.sql`, một bản ở ổ D), đọc lại Production: 64/64 hàm DEFINER `pg_catalog, pg_temp`, `rls_auto_enable` hết quyền gọi từ API, sổ migration 6 dòng. `main` = `0d011f4`. Từ nay anh sửa thẳng trên Production theo từng việc; migration vẫn phải sao lưu + dry-run + anh duyệt.
 - Bài học: lệnh `pg_dump` trên Windows cần đường dẫn đầy đủ (`C:\Program Files\PostgreSQL\17\bin\pg_dump.exe`), chuỗi kết nối để trong biến bằng nháy đơn; mật khẩu gõ vào lệnh nằm trong lịch sử PowerShell.
+
+## Chốt 16/12/2026
+- **Chuyến Đà Lạt dời sang 9/1 – 12/1/2027** (anh dời, cố ý không báo trước để xem tiến độ đẩy nhanh được không). Chuyến thật trên Production: "Đà lạt bộ 4 nguyên tử", 4/4 người đã vào, thủ quỹ Kiệt (Google). Mốc "đi Đà Lạt 2/1" trong các tài liệu cũ là lịch sử.
+- Anh sẽ quay vài shot ngắn quảng cáo trong một clip story; mô tả app cho kịch bản đã gửi anh (`Done-Nha-mo-ta-app-cho-kich-ban.md`).
+
