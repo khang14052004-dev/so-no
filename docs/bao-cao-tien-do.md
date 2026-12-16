@@ -29,8 +29,8 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 | Chen ngang 16–17/11 | Sửa Auth P0 (A1–A3, Q12 khoản cần xử lý): rà soát, phương án, bản vẽ, lõi thuần | 0,5 | 0,5 (Auth P0 lõi + Khoản cần xử lý + STK/cài đặt theo chủ xong, đã lên Production; iPhone 12 màn anh xác nhận ổn 9/12, không kèm ảnh) |
 | 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 1 (Cổng 1–3 xong 9/12; Lỗi A gộp `main`; Đăng xuất, gia cố 46 hàm lên Production 10/12; Google Publish 12/12; hướng dẫn Safari sửa theo iPhone thật 15/12; U3 để dành) |
 | 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 1 (Tổng kết chuyến, Thông báo, thẻ Số dư, đề nghị sửa đã lên Production 15/12; iPhone anh thử đạt) |
-| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,2 (làm sớm 11–15/12: canh khung hình bill, hình đại diện nhóm, 21 loại khoản, hướng dẫn cài iPhone theo máy thật; còn thanh nhắc cài trên Production, tạo chuyến Đà Lạt thật) |
-| **Tổng** | | **11,5** | **10,70 = 93%** |
+| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,6 (canh khung hình bill, hình đại diện nhóm, 21 loại khoản, hướng dẫn cài iPhone; thanh nhắc cài đã lên Production cùng lần gộp 15/12; chuyến thật "Đà lạt bộ 4 nguyên tử" đã tạo (4/4 người đã vào, thủ quỹ Kiệt dùng Google); còn sửa lỗi tới 28/12) |
+| **Tổng** | | **11,5** | **11,10 = 97%** |
 
 - Thiết kế % = phần pha 1 xong ÷ 2. Code % = phần pha 2 xong ÷ 9.
 - Thời gian đã qua = (hôm nay − 13/10) ÷ 76 ngày (13/10 → 28/12).
