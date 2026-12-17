@@ -14,7 +14,7 @@ Phiên không có repo (vd chat claude.ai): gửi "Bản mới nhất" trong fil
 ## Cách tính %
 Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần; pha 1 thiết kế (13–25/10) 2 phần, pha 2 (26/10–28/12) 9 phần, tổng 11. **Từ 17/11 thêm 0,5 phần cho gói sửa Auth P0 (việc chen ngang 16–17/11), pha 2 thành 9,5, tổng 11,5**; vì vậy % từ 17/11 thấp hơn cách tính cũ khoảng 1 điểm. Việc "code xong, chờ anh thử máy thật" vẫn tính xong, kèm ghi chú.
 
-| Tuần | Gói việc | Trọng số | Xong 16/12 |
+| Tuần | Gói việc | Trọng số | Xong 17/12 |
 |---|---|---|---|
 | Pha 1 | Thiết kế: canvas, Design System, bàn giao | 2 | 2 |
 | 26/10–1/11 | Khung app, đăng nhập khách + Google, Giữ chỗ, thẻ mời + Zalo | 1 | 1 |
@@ -29,8 +29,8 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 | Chen ngang 16–17/11 | Sửa Auth P0 (A1–A3, Q12 khoản cần xử lý): rà soát, phương án, bản vẽ, lõi thuần | 0,5 | 0,5 (Auth P0 lõi + Khoản cần xử lý + STK/cài đặt theo chủ xong, đã lên Production; iPhone 12 màn anh xác nhận ổn 9/12, không kèm ảnh) |
 | 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 1 (Cổng 1–3 xong 9/12; Lỗi A gộp `main`; Đăng xuất, gia cố 46 hàm lên Production 10/12; Google Publish 12/12; hướng dẫn Safari sửa theo iPhone thật 15/12; U3 để dành) |
 | 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 1 (Tổng kết chuyến, Thông báo, thẻ Số dư, đề nghị sửa đã lên Production 15/12; iPhone anh thử đạt) |
-| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,6 (canh khung hình bill, hình đại diện nhóm, 21 loại khoản, hướng dẫn cài iPhone; thanh nhắc cài đã lên Production cùng lần gộp 15/12; chuyến thật "Đà lạt bộ 4 nguyên tử" đã tạo (4/4 người đã vào, thủ quỹ Kiệt dùng Google); còn sửa lỗi tới 28/12) |
-| **Tổng** | | **11,5** | **11,10 = 97%** |
+| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,75 (canh khung hình bill, hình đại diện nhóm, 21 loại khoản, hướng dẫn cài iPhone, thanh nhắc cài; chuyến thật "Đà lạt bộ 4 nguyên tử" 4/4 người đã vào, thủ quỹ Kiệt dùng Google; 16/12 thêm: nhập Sổ nợ cũ, mất mạng vẫn ghi tiền nhóm, QR từng người, sửa tuổi nợ, phép cộng, xưng hô; còn sửa lỗi tới 28/12) |
+| **Tổng** | | **11,5** | **11,25 = 98%** |
 
 - Thiết kế % = phần pha 1 xong ÷ 2. Code % = phần pha 2 xong ÷ 9.
 - Thời gian đã qua = (hôm nay − 13/10) ÷ 76 ngày (13/10 → 28/12).
@@ -40,7 +40,7 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 - **Trễ:** việc có hạn (tuần kế hoạch, mốc pha) đã qua mà chưa xong. Ghi ai đang giữ (Anh / Claude) và trễ mấy ngày.
 - **Đang chờ:** việc của anh chưa có hạn, ghi từ ngày nào.
 - **Rủi ro:** chưa trễ nhưng chặn mốc sau; ghi "cần trước ngày nào".
-- Mốc cứng: thử kín 7–13/12 · Google Publish trước 7/12 · ngừng thêm tính năng 20/12 · sẵn sàng 28/12 · Supabase Free (giữ hoạt động hoặc lên Pro) trước 28/12 · đi Đà Lạt 2/1/2027.
+- Mốc cứng: thử kín 7–13/12 · Google Publish trước 7/12 · ngừng thêm tính năng 20/12 · sẵn sàng 28/12 · Supabase Free (giữ hoạt động hoặc lên Pro) trước 28/12 · đi Đà Lạt **9/1/2027** (dời 16/12, chuyến 9–12/1).
 
 ## Mẫu báo cáo
 1. Một dòng: **X%** (thiết kế Y%, code Z%) · thời gian đã qua T% · sớm/chậm N ngày.
@@ -49,40 +49,41 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 4. Trễ (ai giữ, mấy ngày) và việc đang chờ anh.
 5. Rủi ro sắp tới (bảng: việc, cần trước, vì sao).
 
-## Bản mới nhất (16/12/2026, sáng thứ Tư)
+## Bản mới nhất (17/12/2026, sáng thứ Năm)
 > Tài liệu phát hành: `docs/phat-hanh-2026-12.md` (10/12).
 
-**93%** (thiết kế 100%, code 92%) · thời gian đã qua 84% · **sớm khoảng 7 ngày**.
+**98%** (thiết kế 100%, code 97%) · thời gian đã qua 86% · **sớm khoảng 9 ngày**.
 
-Đã xong (15/12 chiều → 16/12 sáng):
-- **Lên Production 15/12 14:00–14:30:** sao lưu Production (`prod-2026-12-15.sql`, 232 KB) → anh `db push` migration `de_nghi_sua` (dry-run đúng Production, đúng 1 file) → em đọc lại: 7 migration, `server_features` có `fix1`, RLS, cổng chặn app cũ, quyền 4 hàm đúng → gộp `so-no-moi` vào `main` (`0d011f4` → `8f44970`, 48 commit). Anh đã `link` lại Staging, xóa lịch sử PowerShell (chưa đặt lại mật khẩu database, anh quyết).
-- Icon đồng hồ cát ở Cân đối và Thống kê đổi sang icon nét như thẻ Số dư (Figma).
-- Chặn bôi chọn chữ khi nhấn giữ (trừ ô nhập).
-- Khung nét đứt "Sắp tới": dash 10, gap 5, đầu phẳng, góc nhọn theo Figma.
-- `main` = `so-no-moi` = `1c23264`. Từ giờ không còn tính năng nào chỉ nằm ở Staging.
+Đã xong (16/12 sáng → 17/12 sáng), tất cả đã lên Production, `main` = `c01883e` (9 commit từ `1c23264`, 349 bài kiểm đạt):
+- **Nhập từ Sổ nợ cũ** (Tôi › Nhập từ Sổ nợ cũ): chép một lần, 18 người, 417 khoản, người khác nợ anh 532.000đ; đối chiếu 10 người đang nợ khớp app cũ; anh thử Staging rồi cho lên `main`. Nhập lại không ghi đôi.
+- **Mất mạng vẫn ghi được tiền nhóm:** góp quỹ, Done nha / VietQR ở Cân đối, thủ quỹ Đã nhận góp, Đã nhận lượt chuyển; có mạng tự gửi (anh thử bản thử thấy tự gửi). Khóa cân đối vẫn cần mạng.
+- **Sổ nợ:** tuổi nợ tính từ khoản còn treo (a Duy hết nhãn "8 ngày" nhầm), nợ quá 7 ngày lên đầu Theo người; nút **Mã QR từng người** (dòng xổ xuống + chi tiết) mở màn Mã QR điền sẵn số nợ + tên, có Chia sẻ / Lưu hình; **giữ phép cộng** (gõ 52+12 thì chi tiết và tin Báo nợ hiện 52k+12k).
+- **Báo nợ:** chọn xưng Mình / Anh / Em.
+- Avatar bỏ từ xưng hô ("a Minh" ra M). Vé QR: lỗ khuyết thật, bóng đi theo lỗ.
+- Quyết định: giữ Supabase Free (anh chưa muốn tốn tiền); chuyến Đà Lạt dời 9–12/1/2027; việc chỉ sửa Sổ nợ đẩy thẳng `main` để anh kiểm trên Production. Đã gửi anh mô tả app cho kịch bản clip story.
 
 Việc của anh:
 | Việc | Mục đích | Cần trước |
 |---|---|---|
-| Thử app Production sau khi gộp (nhóm thử, 2 tài khoản: đề nghị sửa, Thông báo) | Xác nhận bản Production chạy ổn | 17/12 |
-| Chốt màu khung nét đứt (gửi link Figma, hoặc nói "đồng bộ" / "giữ xám") | Em đang chờ, khung "Sắp tới" vàng nâu, "Không có khoản nào" xám | Không gấp |
+| Thử app Production bằng 2 tài khoản (đề nghị sửa, Thông báo) | Phần gọi máy chủ mới mới thử bằng giả lập và đọc cấu trúc | 17/12 |
+| Thử mất mạng ghi góp quỹ / Done nha trên Production | Mới thấy đạt ở bản thử (Staging) | 20/12 |
+| Dùng Sổ nợ trên app mới, chỉ ghi ở MỘT nơi (app cũ hoặc Done Nha) | Chép một lần, ghi hai nơi sẽ lệch | Hằng ngày |
 | Xem lại 21 loại khoản | Em đoán chủ đề | 20/12 |
 | Đối chiếu số Thống kê với Sổ nợ và Số dư | Em chỉ kiểm bằng giả lập | Chờ từ 23/11 |
-| Chọn Supabase Free hay lên Pro | Free tự ngủ khi ít hoạt động | 28/12 |
 | Hỏi luật sư về dữ liệu cá nhân | Em chỉ suy luận từ văn bản luật | Trước khi mở cho người ngoài nhóm bạn |
 
-Tiếp theo (Claude): sửa lỗi anh gặp khi thử Production; 21–28/12 thanh nhắc cài trên Production, tạo chuyến Đà Lạt thật; chụp sao lưu Production khoảng 1/1. Sau chuyến: B2, B3, Chia theo món, thông báo đẩy, ô tìm loại khoản.
+Tiếp theo (Claude): chỉ sửa lỗi anh gặp (nhất là Sổ nợ anh dùng hằng ngày), không thêm tính năng sau 20/12; sao lưu Production trước chuyến (đề xuất 7/1). Sau chuyến: gộp người qua nhiều nơi, B2, B3, Chia theo món, thông báo đẩy, ô tìm loại khoản.
 
-Trễ: chốt UI/flow A–E (hạn 29/11) trễ 17 ngày, anh giữ (đề xuất đóng, phần còn lại đã hoãn sau chuyến).
+Trễ: chốt UI/flow A–E (hạn 29/11) trễ 18 ngày, anh giữ (đề xuất đóng, phần còn lại đã hoãn sau chuyến).
 
 Rủi ro:
 | Việc | Cần trước | Vì sao |
 |---|---|---|
-| Còn 4 ngày tới mốc ngừng thêm tính năng 20/12 | 20/12 | Đã gộp hết lên Production, từ nay chỉ nên sửa lỗi |
-| Bản Production chưa ai thử bằng 2 tài khoản | 17/12 | Phần gọi máy chủ mới (đề nghị sửa) mới chỉ thử bằng giả lập và đọc cấu trúc |
+| Còn 3 ngày tới mốc ngừng thêm tính năng 20/12 | 20/12 | 16/12 còn thêm nhiều thứ (nhập Sổ cũ, mất mạng, QR); từ nay chỉ nên sửa lỗi |
+| Bản Production chưa ai thử bằng 2 tài khoản | 17/12 | Đề nghị sửa, Thông báo mới thử bằng giả lập |
+| Supabase Free tự ngủ khi ít hoạt động | 9/1 | Anh giữ Free; ngủ không mất dữ liệu, bấm Restore; trước chuyến nên mở app đều |
 | Mật khẩu database Production còn trong bộ nhớ / ảnh chụp | Sớm | Anh chọn chưa đặt lại; đã xóa lịch sử PowerShell |
 | Giấy phép hình kẹp, mảnh giấy, logo ngân hàng, icon nét, chữ DONE NHA | Trước lên cửa hàng ứng dụng | Nguồn chưa rõ |
-| Supabase Free | 28/12 | Tự ngủ khi ít hoạt động |
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
@@ -109,6 +110,8 @@ Rủi ro:
 | 12/12 | 90% | 100% | 88% | 79% | sớm ~8 ngày |
 | 14/12 | 90% | 100% | 88% | 82% | sớm ~7 ngày |
 | 15/12 | 92% | 100% | 91% | 83% | sớm ~7 ngày |
-| 16/12 | 93% | 100% | 92% | 84% | sớm ~7 ngày |
+| 16/12 sáng | 93% | 100% | 92% | 84% | sớm ~7 ngày |
+| 16/12 chiều | 97% | 100% | 96% | 84% | sớm ~10 ngày (bảng trọng số, chưa có bản báo cáo riêng) |
+| 17/12 | 98% | 100% | 97% | 86% | sớm ~9 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).
