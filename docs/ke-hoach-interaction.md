@@ -1,7 +1,7 @@
 # Đặc tả Interaction & Motion – Done Nha (bản chốt, KHÓA 17/12/2026)
 
-Anh chốt 17/12 (11:10, 11:13), khóa 11:19 sau khi làm rõ hai điểm kỹ thuật (ngoại lệ xổ xuống, kiểm View Transitions theo khả năng). Đây là căn cứ triển khai **sau chuyến Đà Lạt** (sau 12/1/2027).
-**Chưa code. Chưa chép token vào `tokens.css` của app. Chưa sửa giao diện thật.** Token đã ghi vào artifact Design System "Done Nha" (bản `1797481203-d97f`, mục README "Chuyển động", hai nhóm token `duration`, `easing`; mục "Biểu đồ" đã sửa cho khớp app: đã thu `yellow`, chưa thu `fill-quiet`).
+Anh chốt 17/12 (11:10, 11:13), khóa 11:19 sau khi làm rõ hai điểm kỹ thuật (ngoại lệ xổ xuống, kiểm View Transitions theo khả năng). **ĐỔI LỊCH 17/12 (anh: "muốn trước chuyến", rồi "làm"): Đợt 1 làm TRƯỚC chuyến**, trên nhánh riêng `motion-1` của repo `done-nha` (commit `5480727`, đã đẩy; `main` KHÔNG đổi). Lịch: 17–19/12 code; 20–22/12 anh dùng bản xem trước `https://motion-1.done-nha.pages.dev` (nối Staging; đăng nhập Google chỉ chạy nếu anh thêm `https://motion-1.done-nha.pages.dev/**` vào Redirect URLs của Staging, không thì thử bằng khách); ~23/12 anh duyệt mới gộp `main`; 23/12–1/1 theo dõi; từ 2/1 ngừng đổi chuyển động; lỗi thì revert. Đợt 2 vẫn sau chuyến. Việc Sổ nợ vẫn đẩy thẳng `main` trong lúc này.
+Token đã ghi vào artifact Design System "Done Nha" (bản `1797481203-d97f`, mục README "Chuyển động", hai nhóm token `duration`, `easing`; mục "Biểu đồ" đã sửa cho khớp app: đã thu `yellow`, chưa thu `fill-quiet`).
 
 ## 1. Phong cách
 Nhẹ nhàng, gọn, phản hồi rõ ràng nhưng không phô diễn. Ưu tiên rõ ràng và dễ dùng hơn đẹp mắt. App không phải lúc nào cũng chuyển động.
@@ -45,7 +45,7 @@ Khi triển khai: chép `tokens.json` từ Design System về `app/design/`, ch�
 ## 4. Đợt 2 (giữ danh sách, sau Đợt 1, cũng sau chuyến)
 Danh sách thay đổi (khoản mới trượt vào, xóa thu lại, Hoàn tác quay về) · Số và biểu đồ (cột mọc, vòng vẽ dần, số đếm lên) · Chuyển cảnh liên kết (thẻ polaroid → Chi tiết, ô nhóm → màn nhóm, xem hình lớn) · Khoảnh khắc vui nhẹ (con dấu Done nha, Sòng phẳng, Khóa cân đối) · Kéo để tải lại · Rung Android. Mỗi mục làm theo đúng phong cách và token ở trên; cần anh duyệt lại trước khi làm.
 
-## 5. Cách triển khai (sau chuyến)
+## 5. Cách triển khai (Đợt 1 trước chuyến, xem lịch ở đầu)
 1. Nhánh riêng (không làm trên `main`, không đẩy thẳng như việc Sổ nợ).
 2. Đưa lên Preview (Staging) để anh dùng 2–3 ngày trên máy thật.
 3. Kiểm: 360px, 412px, Android (S24 + một máy yếu), iPhone (Safari và Chrome), chế độ giảm chuyển động; đo khung hình bằng công cụ của Chrome.
@@ -55,3 +55,13 @@ Danh sách thay đổi (khoản mới trượt vào, xóa thu lại, Hoàn tác 
 - Không thêm chuyển động ngoài danh sách đã duyệt.
 - Không đổi logic nghiệp vụ, API, cơ sở dữ liệu, luồng tiền.
 - Chỗ dễ lỗi cần thử kỹ: đóng bảng đáy rồi chuyển màn trong lúc hiệu ứng chạy, bấm hai lần khi bảng đang trượt, nút back của máy với lớp back hiện có (`lib/backLayer.js`), bảng đáy khi bàn phím bật (`useKeyboardSafe`).
+
+## 7. Ghi chú khi code Đợt 1 (17/12)
+- **Thanh báo xuất hiện chỉ mờ vào**, không động chiều cao (nội dung bên dưới nhảy xuống ngay). Lý do: động chiều cao là chuyển động layout, đặc tả chỉ cho vùng xổ xuống. Áp cho thanh mất mạng, thanh Chờ gửi, Đề nghị sửa, Notice.
+- Lớp nổi rời đi (bảng đáy, toast, thanh Hoàn tác, xem hình lớn): app gỡ ngay như cũ; một bản sao không bấm được, không đọc được chạy hiệu ứng ẩn 200ms rồi tự xóa (`lib/motion.js`). Không màn nào phải chờ.
+- Chuyển trang: chỉ khi trình duyệt có `document.startViewTransition`; iPhone vuốt mép để lùi thì không chạy thêm (trình duyệt đã tự có hiệu ứng). Thanh menu đứng yên, viên mục đang chọn mờ chéo.
+- Ô chọn có viên trượt: mọi `Segmented` (Nợ/Nhóm, Ngày/Tuần/Tháng, Lịch/Số dư/Quỹ, Ghi nợ/Ghi trả, Gửi chung/từng người) + nút Xấp hình | Lịch tháng.
+- Xổ xuống mượt (`Collapse`): thẻ Số dư, dòng người ở Sổ nợ, Các đợt trước, Đã tất toán, người ở Báo nợ, "và n người nữa" ở Thống kê.
+- Thanh Hoàn tác có vạch đếm lùi (Nhóm 8 giây, Cân đối 8 giây, Lịch sử giao dịch 7 giây, Thông báo 5 giây). Giảm chuyển động: vạch đứng yên + chữ "Còn n giây".
+- Vòng quay trong nút chỉ ở nút có `aria-busy` và việc kéo dài quá 300ms; không có ở nút nhỏ, nút chụp hình (chữ đã đổi "Đang …").
+- Kiểm trên giả lập (Chromium) 360/412px, cả chế độ giảm chuyển động: 351 bài kiểm đạt, không lỗi trang, không kéo ngang, nút back đóng bảng trước như cũ. CHƯA thử máy thật (iPhone Safari/Chrome, S24, máy yếu).
