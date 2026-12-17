@@ -206,5 +206,15 @@ Màn nhóm (A–E) đang được thử. Đề xuất làm P1 trước chuyến 
 3. Nới vùng bấm vô hình (không đổi hình) cho nút Xấp hình \| Lịch tháng và nút đóng bảng?
 4. Icon chia sẻ: giữ `share-network` cho mọi máy hay đổi theo máy (iPhone hộp mũi tên lên, Android 3 chấm)?
 5. "Đã chọn" trong danh sách người: thống nhất về con dấu sticker cho cả màn nhóm (sau 12/1), hay giữ dấu tích Phosphor ở A–E?
+6. Số đỏ trên chuông: chỉ đếm việc **Cần bạn** (theo Apple: huy hiệu đỏ chỉ cho tin quan trọng), hay giữ đếm cả Mới cập nhật như hiện tại?
 
-*Giới hạn của audit: em đọc trang Apple qua bản Markdown chính thức và mô tả chữ của hình, không tự xem hình; chưa đọc các trang SF Symbols, Accessibility. Ảnh chụp lấy từ bản giả lập, không phải máy thật.*
+## 9. Bổ sung sau khi đọc trang gốc trên Chrome (17/12)
+Đã xem từng hình của trang Icons và đọc thêm SF Symbols, Tab bars, Accessibility (chi tiết: `apple-hig-icons-research.md` mục 2.6–2.7). Kết luận audit **không đổi**, có thêm căn cứ:
+- **B1/B2 (nét không đều):** hình "cùng một độ dày nét" của Apple là đúng lỗi này. Giữ ưu tiên.
+- **A1 (Bước trước/sau):** Apple dùng mũi tên chữ U cho Hoàn tác/Làm lại → đổi sang `arrow-u-up-left/right` có căn cứ trực tiếp.
+- **Thanh menu:** Apple khuyên thanh tab dùng **bản đặc** và luôn có nhãn chữ → cách Fill + nhãn của Done Nha đúng; không cần đổi.
+- **Chuông (huy hiệu đỏ):** Apple chỉ dùng huy hiệu đỏ cho tin quan trọng. Số đỏ trên chuông đang cộng cả "Mới cập nhật"; nên cân nhắc chỉ đếm **Cần bạn** (câu hỏi mới, thêm vào mục 8).
+- **C2/C3 (ô bấm):** Apple: mặc định 44×44pt, tối thiểu 28×28pt. 44×36 và 40×40 qua mức tối thiểu nhưng dưới mặc định → hạ xuống P3, vẫn nới vùng bấm cho đúng luật ≥ 44px của Done Nha.
+- **Trạng thái không dùng được:** SF Symbols dùng biến thể gạch chéo; Done Nha đã có `push-pin-slash`, có thể dùng cùng kiểu cho các chỗ "tắt" khác khi cần.
+
+*Giới hạn: ảnh chụp app lấy từ bản giả lập, không phải máy thật. Chưa đọc các trang Inclusion, VoiceOver, Right to left (ít liên quan vì app chỉ tiếng Việt).*

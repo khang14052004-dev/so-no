@@ -11,11 +11,11 @@ Ký hiệu dùng trong báo cáo:
 
 | Nội dung | Đã đọc? | Ghi chú |
 |---|---|---|
-| Trang `…/icons?changes=l_9_3` | Trang cần JavaScript | Bản HTML chỉ có câu "This page requires JavaScript". Trang này tự chỉ tới bản Markdown dành cho công cụ tự động. |
+| Trang `…/icons?changes=l_9_3` | **Đọc hết trên Chrome của anh** (17/12) | Lần đầu công cụ đọc trang chỉ thấy câu "This page requires JavaScript" nên đọc bản Markdown; lần 2 mở thẳng trong Chrome, đọc chữ và xem từng hình. Chữ khớp bản Markdown, có thêm chú thích dưới hình. |
 | Bản Markdown `…/icons.md` | **Đọc hết**, từ đầu tới cuối | Gồm phần mở đầu, Best practices, Standard icons (9 bảng), Platform considerations (macOS · Document icons), Resources, Change log. Bản máy lấy được lưu ngày 15/12/2026. |
-| Hình minh họa trong trang | Chỉ đọc **mô tả chữ (alt text)** | Không mở được tệp hình. Mô tả của Apple khá chi tiết nên vẫn nắm được ý từng hình, nhưng em không tự nhìn thấy hình. |
+| Hình minh họa trong trang | **Đã xem từng hình** (17/12) | Ghi chú những gì thấy ở mục 2.6. |
 | Phần "changes=l_9_3" | Đối chiếu qua Change log | Tham số này dùng để tô các thay đổi. Change log ghi: 9/6/2025 thêm bảng SF Symbols cho các hành động phổ biến; 21/6/2023 thêm visionOS. |
-| Trang liên quan (SF Symbols, App icons, Inclusion, VoiceOver, Right to left) | **Chưa đọc** | Công cụ đọc trang chặn các địa chỉ này. Những ý về vùng chạm, độ tương phản dưới đây là kiến thức chung, ghi rõ không phải từ trang Icons. |
+| Trang liên quan | **Đã đọc 3 trang** (17/12): SF Symbols, Tab bars, Accessibility (phần Mobility) | Chưa đọc: App icons (không liên quan icon trong app), Inclusion, VoiceOver, Right to left. Ghi chú ở mục 2.7. |
 | Video WWDC 2017 (session 823) | Chưa xem | Trang chỉ có link. |
 
 ## 2. Tổng hợp nội dung trang, theo đúng thứ tự
@@ -96,6 +96,20 @@ Ký hiệu dùng trong báo cáo:
 - Liên quan: App icons, SF Symbols. Video WWDC17-823.
 - Change log: 9/6/2025 (bảng Standard icons), 21/6/2023 (visionOS).
 
+### 2.6 Những gì thấy trên hình (xem trên Chrome, 17/12)
+- **Hình đồng đều (Best practices):** 4 icon đặc (máy ảnh, tim, phong bì, đồng hồ báo thức) đặt trên dải hồng có vạch đỏ ở giữa. Đồng hồ báo thức ló ra ngoài dải, cố ý cho nặng mắt bằng các icon kia. Hình thứ 2 tô xanh các nét bên trong: mọi icon **cùng một độ dày nét**. Đây chính là chỗ Done Nha lệch (Phosphor nét 1,5 trên khung 24 cạnh icon nét Figma 1,2px).
+- **Canh giữa bằng mắt:** icon tải xuống trong đĩa đen, có hai thanh hồng chỉ phần đệm. Bản "trước" canh đúng toán học nhưng trông lệch; bản "sau" dời nhẹ cho cân. Áp cho icon menu hình không đối xứng (B6/C4 trong audit).
+- **Thanh công cụ:** icon đang chọn nằm trên **viên bo tròn màu nhấn**, hình icon giữ nguyên nét. Done Nha đổi cả hình (Fill) lẫn nền viên vàng: hai tín hiệu cùng lúc. Không sai, và trang Tab bars của Apple (mục 2.7) nói thanh tab nên dùng bản đặc.
+- **Bảng Standard icons:** toàn bộ là bản **viền, nét Regular, mảnh** (kéo, tài liệu, tích, x, thùng rác, mũi tên chữ U, bút trên ô vuông, cộng, ba chấm, kính lúp, bộ lọc, chia sẻ, máy in, người, ngón cái, lịch, hộp lưu trữ…). Khớp với lựa chọn Phosphor Regular làm mặc định của Done Nha.
+- **Hoàn tác / Làm lại:** Apple dùng `arrow.uturn.backward` / `arrow.uturn.forward` (mũi tên chữ U). Củng cố đề xuất A1: "Bước trước / Bước sau" ở Tổng kết chuyến dùng mũi tên chữ U, không dùng vòng xoay.
+- **Bản địa hóa:** bảng chữ nhiều hệ chữ (Latin, Ả Rập, Bengal, Gujarat, Do Thái, Hindi, Nhật, Kannada) và icon trang chữ có bản trái-phải / phải-trái. Done Nha chỉ tiếng Việt nên chưa cần, ghi để biết.
+- **Document icons (macOS):** hình tờ giấy gấp góc, nền, hình giữa, chữ; bản 16px bỏ bớt chi tiết (bỏ lưới, chỉ giữ nét chính). Ý dùng được: **icon nhỏ thì bỏ chi tiết**, giống sticker Done Nha khi hiện 36–44px.
+
+### 2.7 Trang liên quan đã đọc (17/12)
+- **SF Symbols:** bản **viền** là phổ biến nhất, hợp thanh công cụ, danh sách, chỗ đặt cạnh chữ; bản **đặc** nhấn mạnh hơn, hợp **thanh tab iOS**, thao tác vuốt, và chỗ dùng màu nhấn báo đang chọn. Biến thể **gạch chéo** để báo một thứ không dùng được; biến thể **có khung tròn/vuông** giúp dễ đọc ở cỡ nhỏ. Icon tự vẽ phải giống bộ hệ thống về mức chi tiết, độ đậm, canh hàng, góc nhìn; phải có nhãn cho trình đọc màn hình. Chuyển động icon: dùng có chừng, mỗi chuyển động phải có mục đích.
+- **Tab bars:** thanh tab để **đi giữa các mục**, không đặt thao tác; **luôn có nhãn chữ** dưới icon, một chữ nếu được; **ưu tiên icon đặc** cho đồng bộ nền tảng; **không ẩn hay vô hiệu nút tab** kể cả khi mục trống (giải thích vì sao trống); huy hiệu đỏ chỉ cho tin quan trọng, kẻo mất ý nghĩa; tránh màu nhãn tab giống nền nội dung.
+- **Accessibility › Mobility:** cỡ điều khiển **mặc định 44×44pt, tối thiểu 28×28pt** trên iOS/iPadOS; khoảng cách giữa các nút quan trọng ngang cỡ nút, nút có viền nên chừa khoảng 12pt xung quanh. Cho phép phóng chữ và icon (tốt nhất tới 200%).
+
 ## 3. Nguyên tắc quan trọng cho Done Nha
 
 | Nguyên tắc Apple | Ý nghĩa thiết kế | Áp dụng vào Done Nha |
@@ -129,7 +143,7 @@ Ký hiệu dùng trong báo cáo:
    - "Chờ" dùng đồng hồ cát nét Figma ở 4 chỗ và đồng hồ cát Phosphor ở chỗ khác.
 3. **Ba họ hình cạnh nhau:** Phosphor (nét 1,5 trên khung 24), icon nét Figma (1,2–1,25px trên màn), hai icon vẽ riêng ở thanh menu. Thẻ Số dư đặt icon nét Figma ngay trên dòng có mũi tên xổ Phosphor Bold.
 4. **Cỡ icon quá nhiều bậc:** 11, 12, 14, 16, 18, 20, 22, 24, 26, 28px. Riêng dấu đóng `x` có 5 cỡ (12–22), dấu tích có 6 cỡ (12–28).
-5. **Ô bấm dưới 44px:** nút đổi Xấp hình | Lịch tháng 44×36px, nút đóng bảng 40×40px. *(Ý này không nằm trong trang Icons; là mức tối thiểu phổ biến của Apple/WCAG mà em biết, chưa đối chiếu trang gốc trong lần này.)*
+5. **Ô bấm dưới 44px:** nút đổi Xấp hình | Lịch tháng 44×36px, nút đóng bảng 40×40px. *(Đã đối chiếu trang Accessibility của Apple 17/12: mặc định 44×44pt, tối thiểu 28×28pt. Hai nút này qua mức tối thiểu nhưng dưới mức mặc định; Done Nha tự đặt luật ≥ 44px nên vẫn sửa.)*
 
 ### 4.3 Cơ hội cải thiện
 - Viết **bảng nghĩa icon** (một hành động ↔ một hình), dựa trên bảng Standard icons của Apple nhưng dùng Phosphor.
