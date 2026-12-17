@@ -1,13 +1,15 @@
-# Đặc tả Interaction & Motion – Done Nha (bản chốt 17/12/2026)
+# Đặc tả Interaction & Motion – Done Nha (bản chốt, KHÓA 17/12/2026)
 
-Anh chốt 17/12 (11:10 và 11:13). Đây là căn cứ triển khai **sau chuyến Đà Lạt** (sau 12/1/2027).
-**Chưa code. Chưa chép token vào `tokens.css` của app. Chưa sửa giao diện thật.** Token đã ghi vào artifact Design System "Done Nha" (bản `1797480866-a048`, mục README "Chuyển động", hai nhóm token `duration`, `easing`).
+Anh chốt 17/12 (11:10, 11:13), khóa 11:19 sau khi làm rõ hai điểm kỹ thuật (ngoại lệ xổ xuống, kiểm View Transitions theo khả năng). Đây là căn cứ triển khai **sau chuyến Đà Lạt** (sau 12/1/2027).
+**Chưa code. Chưa chép token vào `tokens.css` của app. Chưa sửa giao diện thật.** Token đã ghi vào artifact Design System "Done Nha" (bản `1797481203-d97f`, mục README "Chuyển động", hai nhóm token `duration`, `easing`; mục "Biểu đồ" đã sửa cho khớp app: đã thu `yellow`, chưa thu `fill-quiet`).
 
 ## 1. Phong cách
 Nhẹ nhàng, gọn, phản hồi rõ ràng nhưng không phô diễn. Ưu tiên rõ ràng và dễ dùng hơn đẹp mắt. App không phải lúc nào cũng chuyển động.
 
 - Phản hồi chạm mục tiêu trong 120ms; hiện/ẩn 200–280ms; không gì quá 400ms.
-- Chỉ động `transform` và `opacity`. Không bounce mạnh, không phóng to quá mức, không chuyển động trang trí, không chuyển động chạy liên tục.
+- Mặc định chỉ động `transform` và `opacity`.
+- **Ngoại lệ duy nhất: vùng xổ xuống / thu gọn** được động chiều cao hoặc vùng hiển thị (ví dụ `grid-template-rows` 0fr → 1fr, hay `height` đo sẵn) để nội dung bên dưới dời mượt. Không áp dụng chuyển động layout cho thành phần nào khác. Máy yếu hoặc có lỗi hiệu năng thì ưu tiên mở / đóng ngay, không cố giữ hiệu ứng.
+- Không bounce mạnh, không phóng to quá mức, không chuyển động trang trí, không chuyển động chạy liên tục.
 - Không chuyển động nào được làm chậm thao tác thật: đang chạy hiệu ứng vẫn bấm tiếp được; không chặn chạm (toast, lớp phủ giữ `pointer-events: none` như luật cũ).
 - Bắt buộc hỗ trợ `prefers-reduced-motion`: bật thì chỉ mờ dần nhẹ hoặc không chuyển động (bảng ở mục 3).
 
@@ -33,10 +35,10 @@ Khi triển khai: chép `tokens.json` từ Design System về `app/design/`, ch�
 | 3 | **Bảng đáy** | Hiện: trượt từ dưới lên + nền mờ dần (`enter`, `standard`). Ẩn: trượt xuống (`exit`, `exit`) | Chỉ mờ dần |
 | 4 | **Toast, thanh báo** | Toast: trượt lên 8px + mờ vào; ra thì mờ đi. Toast Hoàn tác có thanh đếm lùi mảnh dưới đáy. Thanh báo (mất mạng, chờ gửi, khoản cần xử lý, đề nghị sửa, Notice) mở ra mượt, nội dung bên dưới dời theo không giật | Chỉ mờ; thanh đếm lùi **đứng yên** và toast có chữ thời gian còn lại, ví dụ "Còn 5 giây" |
 | 5 | **Lỗi ô nhập** | **Không lắc.** Viền `danger` + câu lỗi rõ ràng ngay dưới ô, đọc được bằng trình đọc màn hình (`aria-live="polite"`, `aria-invalid`, `aria-describedby`) | Như nhau |
-| 6 | **Chuyển trang** | Vào trang con: trang mới mờ vào + trượt 12px từ phải; quay lại: trượt 12px ngược. **Không trượt nguyên màn.** Dùng View Transitions của trình duyệt; máy không hỗ trợ (Safari dưới iOS 18) thì đổi ngay như hiện nay | Chỉ mờ chéo |
+| 6 | **Chuyển trang** | Vào trang con: trang mới mờ vào + trượt 12px từ phải; quay lại: trượt 12px ngược. **Không trượt nguyên màn.** Dùng View Transitions khi trình duyệt có: **kiểm khả năng** (`typeof document.startViewTransition === 'function'`), không dựa vào phiên bản hệ điều hành hay tên trình duyệt; không có thì đổi trang ngay như hiện nay | Chỉ mờ chéo |
 | 7 | **Đổi tab thanh menu** | Chỉ mờ chéo nội dung, không trượt. Viên vàng trượt sang mục mới | Đổi ngay, không trượt viên |
 | 8 | **Ô chọn (segmented)** | Nền mục đang chọn trượt sang lựa chọn mới (Nợ/Nhóm, Ngày/Tuần/Tháng, Lịch/Số dư/Quỹ, Ghi nợ/Ghi trả, Gửi chung/từng người) | Đổi ngay |
-| 9 | **Xổ xuống, thu gọn** | Mở/đóng mượt (`expand`), mũi tên xoay; **nội dung bên dưới dịch chuyển mượt, không giật hay nhảy đột ngột** (dòng Theo người, Các đợt trước, Còn ai chưa thu, thẻ Số dư, Đã tất toán) | Mở / đóng ngay |
+| 9 | **Xổ xuống, thu gọn** | Mở/đóng mượt (`expand`), mũi tên xoay; đây là chỗ duy nhất được động kích thước (mục 1, ngoại lệ); **nội dung bên dưới dịch chuyển mượt, không giật hay nhảy đột ngột** (dòng Theo người, Các đợt trước, Còn ai chưa thu, thẻ Số dư, Đã tất toán) | Mở / đóng ngay |
 
 **Hoãn khỏi Đợt 1:** rung phản hồi Android.
 
