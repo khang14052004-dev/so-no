@@ -62,21 +62,21 @@ CHỈ khi máy KHÔNG bật giảm ảnh động: lần đầu dòng người đ
 | 1 | Nhấn co 0,96 / giảm ảnh động thì tối màu | Mọi nút, chip, dòng, thanh menu | ✅ | |
 | 2 | Vòng focus bàn phím 2px | Toàn app (`:focus-visible`) | ✅ | |
 | 3 | Ô nhập viền xanh 1px khi chọn | Màn mới | ✅ | |
-| 4 | Ô nhập viền xanh 1px khi chọn | Màn nhóm (base.css còn 2–2,5px) | ⚠️ | Việc A–E đã ghi từ 11/11 |
-| 5 | Nút mờ nói lý do mà không cần bấm | Ghi nợ (chưa chọn người / chưa gõ tiền), Done nha khoản chi (chưa có giá), Khóa cân đối | ⚠️ | Hiện chỉ nói khi bấm (toast); bấm thì rung lỗi |
-| 6 | Segmented dùng radio + `aria-checked` | `Segmented` (ui.jsx) | ⚠️ | Đang `role="group"` + `aria-pressed` |
-| 7 | Lịch / Số dư / Quỹ dùng tablist / tab | Màn nhóm | ⚠️ | Đang dùng Segmented |
+| 4 | Ô nhập viền xanh 1px khi chọn | Màn nhóm (base.css còn 2–2,5px) | ✅ | Đã đổi 1px (17/12, `8eee6a1`) |
+| 5 | Nút mờ nói lý do mà không cần bấm | Ghi nợ (chưa chọn người / chưa gõ tiền), Done nha khoản chi (chưa có giá), Khóa cân đối | ✅ | Ghi nợ, Done nha khoản chi, Góp quỹ đã có câu lý do dưới nút (17/12). Nút mờ ở màn khác vẫn nói lý do khi bấm |
+| 6 | Segmented dùng radio + `aria-checked` | `Segmented` (ui.jsx) | ✅ | Đã đổi radiogroup + `aria-checked`, mũi tên trái/phải (17/12) |
+| 7 | Lịch / Số dư / Quỹ dùng tablist / tab | Màn nhóm | ✅ | Đã đổi tablist / tab + `aria-selected` (17/12) |
 | 8 | Kết quả qua vùng `aria-live` | Toast, câu báo form | ✅ | |
 | 9 | Ghi nợ: dấu tích + rung khi máy chủ nhận | Sổ nợ › Ghi nhanh, ghi trả nhanh | ✅ | |
 | 10 | Ghi nợ chờ gửi: không tích, nhãn lâu dài | Sổ nợ (thanh Chờ gửi theo lượt ghi) | ✅ | |
 | 11 | Khoản chi: thẻ về chỗ, rung khi máy chủ nhận | Thêm khoản chi → Lịch | ✅ | |
 | 12 | Khoản chi chờ gửi: nhãn Chờ gửi trên thẻ, không rung | Xấp hình, Lịch tháng | ✅ | |
 | 13 | Done nha ở Cân đối: Hoàn tác chỉ khi máy chủ nhận | Cân đối | ✅ | Lưu trên máy chỉ có toast, không Hoàn tác |
-| 14 | Done nha ở Cân đối chờ gửi: nhãn Chờ gửi tại dòng chuyển | Cân đối | ⏳ | Hiện chỉ có toast; nhãn chỉ nằm ở thanh đầu màn nhóm |
-| 15 | Góp quỹ chờ gửi: nhãn Chờ gửi tại dòng góp | Quỹ | ⚠️ | Dòng hiện "Chờ Kiệt xác nhận" dù chưa gửi tới máy chủ: dễ hiểu nhầm là đã báo thủ quỹ |
-| 16 | Đã nhận / xác nhận góp chờ gửi: nhãn tại dòng | Quỹ, Cân đối | ⏳ | |
+| 14 | Done nha ở Cân đối chờ gửi: nhãn Chờ gửi tại dòng chuyển | Cân đối | ✅ | Nhãn "Chờ gửi" tại dòng chuyển (17/12) |
+| 15 | Góp quỹ chờ gửi: nhãn Chờ gửi tại dòng góp | Quỹ | ✅ | Dòng ghi "Lưu trên máy … · chưa tới thủ quỹ" + nhãn Chờ gửi (17/12) |
+| 16 | Đã nhận / xác nhận góp chờ gửi: nhãn tại dòng | Quỹ, Cân đối | ✅ | Nhãn Chờ gửi tại dòng góp / dòng chuyển (17/12) |
 | 17 | Bỏ khoản chờ tách khỏi Hoàn tác | Sổ nợ (Bỏ khoản chờ ✅); nhóm: Xóa khoản chờ gửi ở chi tiết khoản | ✅ | |
-| 18 | Hoàn tác lệnh hủy còn chờ gửi | Sổ nợ › Lịch sử | ⚠️ | Đang gọi là "Hoàn tác" dù lệnh chưa tới máy chủ; nên là "Bỏ lệnh hủy" |
+| 18 | Hoàn tác lệnh hủy còn chờ gửi | Sổ nợ › Lịch sử | ✅ | Lệnh hủy chờ gửi không còn thanh Hoàn tác; hàng chờ có "Bỏ lệnh hủy" (17/12) |
 | 19 | Kéo bảng đáy để đóng | Mọi bảng có nền mờ | ✅ | |
 | 20 | Nháp Thêm khoản chi trong phiên | Thêm khoản chi | ✅ | |
 | 21 | Gợi ý vuốt chỉ khi không giảm ảnh động | Sổ nợ | ✅ | |
