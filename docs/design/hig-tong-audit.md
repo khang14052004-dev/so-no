@@ -107,3 +107,7 @@ Done Nha đã khớp Apple ở hầu hết các mẫu khó: hoãn đăng nhập 
 4. Các câu còn chờ ở hai audit trước (Icons mục 8, Layout mục 6).
 
 *Giới hạn: đọc toàn văn 43 trang liên quan; 64 trang còn lại chỉ đọc tiêu đề và câu nguyên tắc in đậm. Đợt này không xem hình minh họa. Kết luận dựa trên đọc code; riêng H3 cần bấm thử từng bảng để xác nhận.*
+
+## Cập nhật 19/12
+- H1 (mở phóng to hai ngón): anh KHÔNG duyệt. Giữ khóa phóng to; người cần chữ to chỉnh cỡ chữ của máy.
+- Đã làm ưu tiên 1–3 (trừ H1): `done-nha` d34bd71 trên `so-no-moi`.
