@@ -651,3 +651,9 @@ Giao diện:
 ## Chốt 17/12/2026
 - **Sửa khoản Sổ nợ + lịch sử sửa** (anh dặn 17/12; `done-nha` `81298d1` trên `so-no-moi`, chưa lên `main`): bấm một khoản (Lịch sử, chi tiết người) → "Sửa khoản này": đổi số tiền, ghi chú, ngày; người và chiều không đổi (muốn đổi thì hủy rồi ghi lại). Sửa theo cùng luật hủy C2 (đợt đã trả xong, hay khoản nợ của đợt đã có lần trả thì không sửa được). Sửa = ghi bản mới rồi hủy bản cũ; lệnh hủy chỉ chạy sau khi bản mới đã lên sổ (mất mạng vẫn sửa được, có mạng tự gửi). Chi tiết khoản có "Lịch sử sửa · n lần" (phần đã đổi, giờ sửa, bản đầu); Lịch sử giao dịch ghi "Đã sửa" ở bản mới, "Bản cũ" ở bản đã thay. Không đổi máy chủ.
   - Anh dặn 15:19: sửa được cả **cách ghi** số tiền ("35k" → "30+5") dù tổng không đổi; ô số tiền mở ra hiện đúng cách ghi cũ, lịch sử ghi "Sửa cách ghi 35k → 30k+5k". Khoản trả không giữ cách ghi (như Ghi nhanh). `done-nha` `f08accb`.
+
+## Chốt 19/12/2026
+- **Không mở phóng to hai ngón** (anh chốt 19/12, bỏ đề xuất H1 của audit HIG): muốn chữ to thì chỉnh cỡ chữ trong cài đặt máy; chữ app giữ cỡ tiêu chuẩn.
+- Thanh menu: chữ mục mới được viên vàng quét lộ ra (không mờ về 0 rồi hiện lại), thanh không dựng lại khi đổi mục (`done-nha` 7b88e67).
+- Đợt sửa theo Apple HIG, ưu tiên 1–3 (`done-nha` d34bd71 trên `so-no-moi`, chưa gộp `main`): Báo nợ hết giật (đọc sẵn Sổ riêng khi rảnh, chip chọn sẵn ngay khung đầu); vuốt dòng Sổ nợ chỉ còn "Trả hết", màu nhạt (Nhắc nợ ở dòng xổ và chi tiết người); icon báo lỗi / thông tin / mất mạng / đồng bộ tách nghĩa; tên có số đuôi không bị cắt mất số; chữ ở tin xem trước, ghi chú chọn để chép được; chi tiết người có Ghim và Xóa khỏi sổ; bảng Sửa khoản, Đổi tên, Đề nghị sửa giữ nháp khi lỡ đóng; cỡ icon thống nhất, vùng bấm nút X và nút đổi kiểu xem đủ 44px; công tắc Tôi › Rung khi bấm; Xấp hình đổi kiểu tuần/tháng có độ trễ (khỏi nhảy qua lại); Cài đặt nhóm › **Khoản đã xóa**: lấy lại khoản chi mình xóa trong 7 ngày (có người đã rời thì không lấy lại được).
+
