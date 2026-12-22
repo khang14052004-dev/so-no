@@ -662,3 +662,4 @@ Giao diện:
 ## Chốt 22/12/2026
 - **Gộp bản thử lên Production** (anh duyệt 8:42): `main` = `745656c`, fast-forward từ `bcb0927`, không có migration. Gồm sửa khoản Sổ nợ + lịch sử sửa, chuyển động và phản hồi sau thao tác, đợt sửa HIG, Khoản đã xóa 7 ngày, khoảng cách. Cần lùi thì quay về `bcb0927`.
 - **Sổ nợ: Lịch sử giao dịch ra nút trên đầu màn** (anh dặn 22/12 10:18): nút "Lịch sử" bên trái chuông, bấm là mở màn Lịch sử; bỏ mục 5 khoản mới nhất ở cuối màn (thay chốt 24/10). `done-nha` `e1e94a0`, đã lên `main`.
+- **Màn nhóm (anh dặn 22/12 10:29):** nút Chia sẻ link mời ra đầu màn, cạnh bánh răng, bấm là mở bảng chia sẻ của máy. Lịch tháng xếp lại ô dọc: ngày, hình hay sticker, giá (không đè nhau); ngày trống bỏ nền, tuần không có khoản thu thấp. Đang ở `so-no-moi`, chờ anh duyệt mới lên `main`.
