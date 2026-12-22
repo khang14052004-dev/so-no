@@ -659,3 +659,5 @@ Giao diện:
 - **Cho chữ to theo cài đặt máy (hướng B): để SAU chuyến Đà Lạt** (anh chốt 19/12). Hiện iPhone (Safari, Chrome) không phóng chữ trong app theo cỡ chữ máy vì app dùng cỡ px; Android Chrome mới tính một phần. Ước 1,5–2 ngày: đổi cỡ chữ sang đơn vị tương đối + `-apple-system-body`, chừa chữ polaroid, ô lịch, thanh menu, tờ bill; đặt trần ~1,5 lần; kiểm từng màn ở chữ lớn; anh thử máy thật.
 - **Rà khoảng cách 360px (anh dặn 19/12)**, `done-nha` e5e1954 + commit sau trên `so-no-moi`: dòng xổ Ghi trả nhanh chip một hàng, nút "Ghi trả" (thay "Chọn số đã trả", khỏi xuống 2 dòng); dòng phụ đầu màn nhóm và thẻ Quỹ không rớt chữ lẻ; nút Lưu bằng Google nằm trong khung nhắc "Tên chưa lưu"; nhịp chung tiêu đề → khối đầu 16px, giữa các khối 28px, ô chọn mục sát nội dung 16px cho màn nhóm (Lịch, Số dư), Chia bill, Thống kê, Góp quỹ.
 
+## Chốt 22/12/2026
+- **Gộp bản thử lên Production** (anh duyệt 8:42): `main` = `745656c`, fast-forward từ `bcb0927`, không có migration. Gồm sửa khoản Sổ nợ + lịch sử sửa, chuyển động và phản hồi sau thao tác, đợt sửa HIG, Khoản đã xóa 7 ngày, khoảng cách. Cần lùi thì quay về `bcb0927`.

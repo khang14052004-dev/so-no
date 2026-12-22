@@ -29,7 +29,7 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 | Chen ngang 16–17/11 | Sửa Auth P0 (A1–A3, Q12 khoản cần xử lý): rà soát, phương án, bản vẽ, lõi thuần | 0,5 | 0,5 (Auth P0 lõi + Khoản cần xử lý + STK/cài đặt theo chủ xong, đã lên Production; iPhone 12 màn anh xác nhận ổn 9/12, không kèm ảnh) |
 | 7–13/12 | Thử kín cả nhóm, sửa lỗi (4/12 đổi: bỏ thử kín, thay bằng kiểm Staging + iPhone) | 1 | 1 (Cổng 1–3 xong 9/12; Lỗi A gộp `main`; Đăng xuất, gia cố 46 hàm lên Production 10/12; Google Publish 12/12; hướng dẫn Safari sửa theo iPhone thật 15/12; U3 để dành) |
 | 14–20/12 | Tổng kết chuyến, xóa chuyến dọn hình | 1 | 1 (Tổng kết chuyến, Thông báo, thẻ Số dư, đề nghị sửa đã lên Production 15/12; iPhone anh thử đạt) |
-| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,75 (canh khung hình bill, hình đại diện nhóm, 21 loại khoản, hướng dẫn cài iPhone, thanh nhắc cài; chuyến thật "Đà lạt bộ 4 nguyên tử" 4/4 người đã vào, thủ quỹ Kiệt dùng Google; 16/12 thêm: nhập Sổ nợ cũ, mất mạng vẫn ghi tiền nhóm, QR từng người, sửa tuổi nợ, phép cộng, xưng hô; còn sửa lỗi tới 28/12; 22/12: 20 commit của `so-no-moi` chờ anh duyệt gộp `main`) |
+| 21–28/12 | Sửa lỗi, hướng dẫn cài, tạo chuyến Đà Lạt thật | 1 | 0,75 (canh khung hình bill, hình đại diện nhóm, 21 loại khoản, hướng dẫn cài iPhone, thanh nhắc cài; chuyến thật "Đà lạt bộ 4 nguyên tử" 4/4 người đã vào, thủ quỹ Kiệt dùng Google; 16/12 thêm: nhập Sổ nợ cũ, mất mạng vẫn ghi tiền nhóm, QR từng người, sửa tuổi nợ, phép cộng, xưng hô; còn sửa lỗi tới 28/12; 22/12: gộp 20 commit của `so-no-moi` lên `main`) |
 | **Tổng** | | **11,5** | **11,25 = 98%** |
 
 - Thiết kế % = phần pha 1 xong ÷ 2. Code % = phần pha 2 xong ÷ 9.
@@ -54,21 +54,20 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 
 **98%** (thiết kế 100%, code 97%) · thời gian đã qua 92% · **sớm khoảng 4 ngày**.
 
-Đã lên Production (17/12), `main` = `bcb0927`:
+Đã lên Production, `main` = `745656c` (22/12 8:43, anh duyệt; bản trước là `bcb0927`):
 - Thống kê có "Cho nợ & thu về" theo Ngày/Tuần/Tháng, "Còn ai chưa thu"; Sổ nợ chọn người xong con trỏ vào ô số tiền.
-
-Xong nhưng CHỈ ở bản thử `so-no-moi` = `88ceb54` (20 commit, 359 bài kiểm đạt, không có migration mới):
+- Gộp 22/12 từ `so-no-moi` (20 commit, 359 bài kiểm đạt, không có migration mới):
 - Sổ nợ: sửa khoản đã ghi, lịch sử sửa, đổi cách ghi.
 - Chuyển động, phản hồi sau thao tác, kéo bảng đáy để đóng, thanh menu mới.
 - Đợt sửa theo Apple HIG; Khoản đã xóa lấy lại trong 7 ngày; khoảng cách các màn.
 
-Đang chờ anh quyết: gộp `so-no-moi` vào `main`; phân tích hành vi cách A (đề xuất 21/12, chưa code; đề xuất làm sau chuyến vì đã qua mốc 20/12).
+Đang chờ anh quyết: phân tích hành vi cách A (đề xuất 21/12, chưa code; đề xuất làm sau chuyến vì đã qua mốc 20/12).
 
 Trễ (chưa nghe anh báo kết quả): chốt UI/flow A–E (hạn 29/11, 23 ngày); thử Production bằng 2 tài khoản (hạn 17/12, 5 ngày); thử mất mạng ghi góp quỹ / Done nha trên Production và xem 21 loại khoản (hạn 20/12, 2 ngày). Chờ từ 23/11: đối chiếu số Thống kê.
 
-Tiếp theo (Claude): gộp `main` khi anh duyệt, sửa lỗi tới 28/12, sao lưu Production 7/1 (anh chạy lệnh).
+Tiếp theo (Claude): sửa lỗi tới 28/12, sao lưu Production 7/1 (anh chạy lệnh).
 
-Rủi ro: gộp `main` sát ngày đi (đề xuất trước 24/12); Supabase Free tự ngủ (trước 9/1); mật khẩu database Production chưa đặt lại; hỏi luật sư trước khi mở cho người ngoài nhóm bạn; giấy phép hình, logo, icon trước khi lên cửa hàng.
+Rủi ro: 20 commit vừa lên Production chưa được thử trên iPhone thật; Supabase Free tự ngủ (trước 9/1); mật khẩu database Production chưa đặt lại; hỏi luật sư trước khi mở cho người ngoài nhóm bạn; giấy phép hình, logo, icon trước khi lên cửa hàng.
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
