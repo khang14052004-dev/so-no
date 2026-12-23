@@ -30,6 +30,7 @@ Bản cũ giữ nguyên văn ở `docs/luu-tru/` (tra "vì sao", không dùng l�
 ## 2. Cách làm việc
 - Chủ dự án: Nguyên Khang, UI/UX designer. Tiếng Việt, ngắn, hành động trước; nhiều lựa chọn thì bảng so sánh có đánh đổi.
 - Chỉ sửa đúng phần được yêu cầu. Ảnh mẫu anh đưa để tham khảo, không làm giống.
+- Anh đã nói rõ muốn gì thì làm luôn; còn phải chọn hướng thì trình phương án, chờ anh duyệt (23/12).
 - Dựng màn thì đặt bảng vẽ cạnh ảnh chụp app để so trước khi báo xong.
 - **Bảo mật:** KHÔNG ghi vào repo, tài liệu hay trí nhớ: token, link cài đặt riêng, mật khẩu, khóa Supabase, số tài khoản, số thẻ. Thấy file mật khẩu thì không mở, báo anh. Repo `so-no` là CÔNG KHAI.
 - **Đẩy code:**
