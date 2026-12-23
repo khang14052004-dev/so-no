@@ -1,3 +1,5 @@
+> **LƯU TRỮ, không dùng làm luật.** Quyết định đang áp dụng: `CLAUDE.md` ở gốc repo (gộp 23/12/2026). Nội dung dưới giữ nguyên văn.
+
 # Đề xuất: "Xấp ảnh" cho Lịch chuyến đi
 
 Ngày 24/10/2026. Trạng thái: **anh đã chốt 6 câu (24/10 trưa), đã vẽ bản đầu trên canvas bản 211.** Mục "Đã chốt" bên dưới thay cho các chỗ đề xuất cũ nếu khác.

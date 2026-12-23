@@ -2,6 +2,8 @@
 
 **DỰNG LẠI 10/12/2026.** Ba tài liệu gốc (`ke-hoach-phat-hanh-2026-12-04.md`, `tuong-thich-app-may-chu-2026-12-02.md`, `ra-soat-9-loi-ae-2026-12-01.md`) mất ngày 9/12 cùng môi trường làm việc vì chưa đẩy lên GitHub. Tài liệu này dựng lại từ: ghi chú chốt trong `CLAUDE.md`, ghi chú đầu tệp migration `20261201000000_sua_loi_ae.sql`, bộ kiểm `supabase/test/` và kết quả đọc Production ngày 10/12. Không phải bản gốc: chi tiết tái hiện từng lỗi và số liệu từng buổi kiểm thử gốc không còn. Chỗ nào chỉ suy ra từ ghi chú thì ghi rõ.
 
+> Cập nhật 23/12: sổ migration Production giờ 7 dòng (thêm `20261215000000_de_nghi_sua`); app `386ffcd`. Bảng dưới là số ngày 10/12.
+
 ## 1. Trạng thái Production (đọc 10/12 15:02, chỉ SELECT)
 | Mục | Giá trị |
 |---|---|
@@ -67,7 +69,7 @@ Dựng lại từ ghi chú đầu tệp migration. Nhãn (a)–(i) theo rà soá
 | B2 | Thủ quỹ khách mất phiên: chủ nhóm mở lại tên bằng mã dùng một lần; không cho thay thủ quỹ khi quỹ còn tiền | Đụng quyền và tiền quỹ, cần phương án + rà riêng. Nhóm thật không vướng (chủ nhóm ≠ thủ quỹ, thủ quỹ đã có Google) |
 | B3 | `photo_trash` chưa tự dọn (tệp thừa khi app xóa tệp lỗi) | Chỉ tốn chỗ chứa, không mất dữ liệu |
 | Chia theo món (nhóm/chuyến) | Cột `ledger_entries.detail`, máy chủ tự tính lại phần từng người | Đụng chỗ ghi khoản chi và tiền; đặc tả ở `07-handoff/2026-11-16-chia-theo-mon-nhom.md` (máy anh) |
-| U3 | Toast che dòng Vai trò | Anh thấy không ảnh hưởng; ở nhánh `u3-toast`, không gộp |
+| U3 | Toast che dòng Vai trò | Kiểm 23/12: đã nằm trong `main` theo đợt gộp sau, không còn việc |
 
 ## 8. Rủi ro còn mở (10/12)
 - Bản sao lưu Production (`D:\done-nha-backup\prod-2026-12-10.sql`) chỉ một bản ở ổ D, chưa có khóa: chép sang ổ thứ hai, xóa sau chuyến.

@@ -1,3 +1,5 @@
+> **LƯU TRỮ, không dùng làm luật.** Quyết định đang áp dụng: `CLAUDE.md` ở gốc repo (gộp 23/12/2026). Nội dung dưới giữ nguyên văn.
+
 # Bàn giao phiên (đọc đầu tiên khi đổi model hoặc mở phiên mới)
 
 Cập nhật: 15/11/2026 (mục 3, dòng "Cập nhật 15/11"). Người viết: Claude (Opus). Cuối mỗi phiên, viết đè file này cho phiên sau.

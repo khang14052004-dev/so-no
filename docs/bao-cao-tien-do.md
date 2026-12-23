@@ -3,7 +3,7 @@
 Lập 30/10/2026 theo lời anh dặn: anh nhắn **"Báo cáo"** ở bất kỳ phiên nào thì Claude gửi báo cáo tiến độ Done Nha theo mẫu dưới, gồm: việc đã xong, việc tiếp theo, % tiến độ, việc bị trễ.
 
 ## Cách làm mỗi lần
-1. Đọc nguồn: `docs/ke-hoach-tuan.md` (việc theo tuần, dấu [x]), mục "Chốt" mới nhất và "Còn mở" trong `CLAUDE.md`, `git log` của `so-no` và `done-nha` kể từ ngày của "Bản mới nhất".
+1. Đọc nguồn: `CLAUDE.md` mục 1 (hiện trạng), 9 (đang chờ), 10 (sau chuyến), `git log` của `so-no` và `done-nha` kể từ ngày của "Bản mới nhất".
 2. Sửa cột "Xong" ở bảng trọng số cho đúng hôm nay, tính lại %.
 3. Xét trễ và rủi ro theo luật ở dưới.
 4. Gửi báo cáo trong chat theo mẫu (tiếng Việt, ngắn, có bảng).
@@ -66,7 +66,7 @@ Tiếp theo (Claude): sửa lỗi tới 28/12, kiểm cuối 28/12, sao lưu Pro
 
 Rủi ro: bản 22/12 chưa thử trên iPhone thật; đã qua mốc ngừng thêm tính năng 20/12 mà vẫn đổi giao diện; Supabase Free tự ngủ (trước 9/1); mật khẩu database Production chưa đặt lại; hỏi luật sư trước khi mở cho người ngoài nhóm bạn; giấy phép hình, logo, icon trước khi lên cửa hàng.
 
-Tài liệu: `docs-work` đã gộp vào `claude/v3-ghi-no-nhieu-nguoi` 23/12 (anh duyệt); từ nay đẩy tài liệu thẳng lên nhánh này.
+Tài liệu: 23/12 gộp mọi quyết định vào một `CLAUDE.md`, bản cũ ở `docs/luu-tru/`. `docs-work` đã gộp vào `claude/v3-ghi-no-nhieu-nguoi` 23/12 (anh duyệt); từ nay đẩy tài liệu thẳng lên nhánh này.
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |

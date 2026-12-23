@@ -1,3 +1,5 @@
+> **LƯU TRỮ, không dùng làm luật.** Quyết định đang áp dụng: `CLAUDE.md` ở gốc repo (gộp 23/12/2026). Nội dung dưới giữ nguyên văn.
+
 # Kế hoạch theo tuần tới 28/12/2026
 
 Lập 24/10/2026. **Đề xuất, anh duyệt.** Kế hoạch tổng nằm ở tài liệu claude.ai "Done Nha – kế hoạch đến tháng 1/2027"; file này là việc cụ thể theo tuần.

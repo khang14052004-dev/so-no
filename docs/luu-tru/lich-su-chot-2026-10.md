@@ -1,3 +1,5 @@
+> **LƯU TRỮ, không dùng làm luật.** Quyết định đang áp dụng: `CLAUDE.md` ở gốc repo (gộp 23/12/2026). Nội dung dưới giữ nguyên văn.
+
 # Lịch sử chốt tháng 10/2026 (14–18/10)
 
 Chuyển NGUYÊN VĂN từ `CLAUDE.md` ngày 24/10/2026 để CLAUDE.md gọn, đỡ tốn token mỗi phiên.
