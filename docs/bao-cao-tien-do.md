@@ -64,7 +64,9 @@ Trễ (chưa nghe anh báo kết quả): chốt UI/flow A–E (hạn 29/11, 24 n
 
 Tiếp theo (Claude): sửa lỗi tới 28/12, kiểm cuối 28/12, sao lưu Production 7/1 (anh chạy lệnh).
 
-Rủi ro: bản 22/12 chưa thử trên iPhone thật; đã qua mốc ngừng thêm tính năng 20/12 mà vẫn đổi giao diện; Supabase Free tự ngủ (trước 9/1); mật khẩu database Production chưa đặt lại; hỏi luật sư trước khi mở cho người ngoài nhóm bạn; giấy phép hình, logo, icon trước khi lên cửa hàng; nhánh tài liệu chính `claude/v3-ghi-no-nhieu-nguoi` cũ hơn `docs-work` 41 commit.
+Rủi ro: bản 22/12 chưa thử trên iPhone thật; đã qua mốc ngừng thêm tính năng 20/12 mà vẫn đổi giao diện; Supabase Free tự ngủ (trước 9/1); mật khẩu database Production chưa đặt lại; hỏi luật sư trước khi mở cho người ngoài nhóm bạn; giấy phép hình, logo, icon trước khi lên cửa hàng.
+
+Tài liệu: `docs-work` đã gộp vào `claude/v3-ghi-no-nhieu-nguoi` 23/12 (anh duyệt); từ nay đẩy tài liệu thẳng lên nhánh này.
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
