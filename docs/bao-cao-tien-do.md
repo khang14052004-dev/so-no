@@ -14,7 +14,7 @@ Phiên không có repo (vd chat claude.ai): gửi "Bản mới nhất" trong fil
 ## Cách tính %
 Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần; pha 1 thiết kế (13–25/10) 2 phần, pha 2 (26/10–28/12) 9 phần, tổng 11. **Từ 17/11 thêm 0,5 phần cho gói sửa Auth P0 (việc chen ngang 16–17/11), pha 2 thành 9,5, tổng 11,5**; vì vậy % từ 17/11 thấp hơn cách tính cũ khoảng 1 điểm. Việc "code xong, chờ anh thử máy thật" vẫn tính xong, kèm ghi chú.
 
-| Tuần | Gói việc | Trọng số | Xong 22/12 |
+| Tuần | Gói việc | Trọng số | Xong 23/12 |
 |---|---|---|---|
 | Pha 1 | Thiết kế: canvas, Design System, bàn giao | 2 | 2 |
 | 26/10–1/11 | Khung app, đăng nhập khách + Google, Giữ chỗ, thẻ mời + Zalo | 1 | 1 |
@@ -49,25 +49,22 @@ Tính theo khối lượng kế hoạch: mỗi tuần kế hoạch là 1 phần;
 4. Trễ (ai giữ, mấy ngày) và việc đang chờ anh.
 5. Rủi ro sắp tới (bảng: việc, cần trước, vì sao).
 
-## Bản mới nhất (22/12/2026, sáng thứ Ba)
+## Bản mới nhất (23/12/2026, sáng thứ Tư)
 > Tài liệu phát hành: `docs/phat-hanh-2026-12.md` (10/12).
 
-**98%** (thiết kế 100%, code 97%) · thời gian đã qua 92% · **sớm khoảng 4 ngày**.
+**98%** (thiết kế 100%, code 97%) · thời gian đã qua 93% · **sớm khoảng 3 ngày**.
 
-Đã lên Production, `main` = `745656c` (22/12 8:43, anh duyệt; bản trước là `bcb0927`):
-- Thống kê có "Cho nợ & thu về" theo Ngày/Tuần/Tháng, "Còn ai chưa thu"; Sổ nợ chọn người xong con trỏ vào ô số tiền.
-- Gộp 22/12 từ `so-no-moi` (20 commit, 359 bài kiểm đạt, không có migration mới):
-- Sổ nợ: sửa khoản đã ghi, lịch sử sửa, đổi cách ghi.
-- Chuyển động, phản hồi sau thao tác, kéo bảng đáy để đóng, thanh menu mới.
-- Đợt sửa theo Apple HIG; Khoản đã xóa lấy lại trong 7 ngày; khoảng cách các màn.
+Đã lên Production từ báo cáo 22/12, `main` = `386ffcd` = `so-no-moi` (không migration; lùi thì về `e1e94a0`):
+- Sổ nợ: nút Lịch sử ra đầu màn, bỏ mục 5 khoản ở cuối (`e1e94a0`).
+- Màn nhóm: nút Chia sẻ link mời cạnh bánh răng; Lịch tháng ô dọc, hình phủ kín ô (`386ffcd`). Chưa thử trên máy thật.
 
-Đang chờ anh quyết: phân tích hành vi cách A (đề xuất 21/12, chưa code; đề xuất làm sau chuyến vì đã qua mốc 20/12).
+Đang chờ anh quyết: phân tích hành vi cách A (đề xuất 21/12, chưa code; đề xuất làm sau chuyến).
 
-Trễ (chưa nghe anh báo kết quả): chốt UI/flow A–E (hạn 29/11, 23 ngày); thử Production bằng 2 tài khoản (hạn 17/12, 5 ngày); thử mất mạng ghi góp quỹ / Done nha trên Production và xem 21 loại khoản (hạn 20/12, 2 ngày). Chờ từ 23/11: đối chiếu số Thống kê.
+Trễ (chưa nghe anh báo kết quả): chốt UI/flow A–E (hạn 29/11, 24 ngày); thử Production bằng 2 tài khoản (hạn 17/12, 6 ngày); thử mất mạng ghi góp quỹ / Done nha trên Production và xem 21 loại khoản (hạn 20/12, 3 ngày). Chờ từ 23/11: đối chiếu số Thống kê.
 
-Tiếp theo (Claude): sửa lỗi tới 28/12, sao lưu Production 7/1 (anh chạy lệnh).
+Tiếp theo (Claude): sửa lỗi tới 28/12, kiểm cuối 28/12, sao lưu Production 7/1 (anh chạy lệnh).
 
-Rủi ro: 20 commit vừa lên Production chưa được thử trên iPhone thật; Supabase Free tự ngủ (trước 9/1); mật khẩu database Production chưa đặt lại; hỏi luật sư trước khi mở cho người ngoài nhóm bạn; giấy phép hình, logo, icon trước khi lên cửa hàng.
+Rủi ro: bản 22/12 chưa thử trên iPhone thật; đã qua mốc ngừng thêm tính năng 20/12 mà vẫn đổi giao diện; Supabase Free tự ngủ (trước 9/1); mật khẩu database Production chưa đặt lại; hỏi luật sư trước khi mở cho người ngoài nhóm bạn; giấy phép hình, logo, icon trước khi lên cửa hàng; nhánh tài liệu chính `claude/v3-ghi-no-nhieu-nguoi` cũ hơn `docs-work` 41 commit.
 
 ## Lịch sử %
 | Ngày | Tổng | Thiết kế | Code | Thời gian | Sớm/chậm |
@@ -98,5 +95,6 @@ Rủi ro: 20 commit vừa lên Production chưa được thử trên iPhone th�
 | 16/12 chiều | 97% | 100% | 96% | 84% | sớm ~10 ngày (bảng trọng số, chưa có bản báo cáo riêng) |
 | 17/12 | 98% | 100% | 97% | 86% | sớm ~9 ngày |
 | 22/12 | 98% | 100% | 97% | 92% | sớm ~4 ngày |
+| 23/12 | 98% | 100% | 97% | 93% | sớm ~3 ngày |
 
 Ghi chú: các mốc 28/11–6/12 không còn trong bản ghi (mất cùng môi trường làm việc 9/12).
